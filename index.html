@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GU Macros — Busca de Siglas</title>
+<meta name="description" content="Busca rápida das siglas de patologia geniturinária (GU Macros).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#search" data-i18n="skip">Pular para a busca</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">GU</span>
+      <div class="brand-text">
+        <h1>GU Macros</h1>
+        <p class="subtitle" data-i18n="subtitle">Busca de siglas de patologia</p>
+      </div>
+    </div>
+    <div class="header-actions">
+      <div class="lang-toggle" role="group" aria-label="Idioma / Language">
+        <button type="button" class="lang-btn" data-lang="pt">PT</button>
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <section class="search-section">
+    <div class="search-box">
+      <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 21l-4.35-4.35M11 18a7 7 0 1 1 0-14 7 7 0 0 1 0 14z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <input type="search" id="search" autocomplete="off" spellcheck="false"
+             data-i18n-attr="placeholder" data-i18n="placeholder"
+             placeholder="Buscar por código ou termo clínico…" aria-label="Buscar">
+      <button type="button" id="clear-btn" class="clear-btn" hidden aria-label="Limpar">&times;</button>
+    </div>
+    <p class="hint" data-i18n="hint">Digite um código (ex.: 336, ATYP, PNI) ou um termo (ex.: gleason, intraductal).</p>
+
+    <div class="filters" id="filters" role="group" aria-label="Categorias"></div>
+  </section>
+
+  <section class="results-section">
+    <div class="results-meta">
+      <span id="result-count" class="result-count"></span>
+    </div>
+    <div id="results" class="results"></div>
+    <div id="empty" class="empty-state" hidden>
+      <p data-i18n="noResults">Nenhuma sigla encontrada.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>
+    <span data-i18n="footerSource">Fonte:</span> GU Macros 2025 (Update 1) ·
+    <span id="total-count"></span> <span data-i18n="footerCodes">siglas</span>
+  </p>
+  <p class="disclaimer" data-i18n="disclaimer">Ferramenta de consulta de uso interno. As descrições são reproduzidas do documento original em inglês.</p>
+</footer>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

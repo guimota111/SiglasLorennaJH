@@ -1,0 +1,1670 @@
+[
+  {
+    "code": "COMBOCA",
+    "description": "NOTE: THE DIAGNOSIS OF CARCINOMA IS SUPPORTED BY THE FAILURE OF IMMUNOPEROXIDASE STAINING FOR HIGH MOLECULAR WEIGHT CYTOKERATIN AND P63 TO DEMONSTRATE BASAL CELLS IN THE ATYPICAL GLANDS. ALSO FAVORING THE DIAGNOSIS OF CANCER IS THAT STAINS FOR RACEMASE (A MARKER PREFERENTIALLY EXPRESSED IN PROSTATE CANCER) ARE POSITIVE.",
+    "category": "PROSTATE",
+    "subcategory": "IMMUNOSTAINS"
+  },
+  {
+    "code": "903",
+    "description": "NOTE: THE DIAGNOSIS OF CARCINOMA IS SUPPORTED BY THE FAILURE OF IMMUNOPEROXIDASE STAINING FOR HIGH MOLECULAR WEIGHT CYTOKERATIN TO DEMONSTRATE BASAL CELLS IN THE ATYPICAL GLANDS.",
+    "category": "PROSTATE",
+    "subcategory": "IMMUNOSTAINS"
+  },
+  {
+    "code": "P63",
+    "description": "NOTE: THE DIAGNOSIS OF CARCINOMA IS SUPPORTED BY THE FAILURE OF IMMUNOPEROXIDASE STAINING FOR P63 TO DEMONSTRATE BASAL CELLS IN THE ATYPICAL GLANDS.",
+    "category": "PROSTATE",
+    "subcategory": "IMMUNOSTAINS"
+  },
+  {
+    "code": "RACE",
+    "description": "NOTE: THE DIAGNOSIS OF PROSTATE CANCER IS SUPPORTED BY A POSITIVE STAINING FOR ALPHA-METHYL COA RACEMASE, A MARKER THAT IS PREFERENTIALLY EXPRESSED IN PROSTATE CANCER (CANCER RES 15:2200-6, 2002).",
+    "category": "PROSTATE",
+    "subcategory": "IMMUNOSTAINS"
+  },
+  {
+    "code": "COMBOATP",
+    "description": "NOTE: BY ITSELF, NEGATIVE STAINING FOR HIGH MOLECULAR WEIGHT CYTOKERATIN AND P63 IN A SMALL FOCUS OF GLANDS, AS SEEN IN THIS CASE, IS NOT DIAGNOSTIC OF CANCER. THE IMMUNOHISTOCHEMICAL STAIN FOR ALPHA-METHYACYL-COA RACEMASE (P504S) IS POSITIVE. HOWEVER, THIS MARKER IS ALSO FOUND POSITIVE IN THE MAJORITY OF HIGH GRADE PROSTATIC INTRAEPITHELIAL NEOPLASIA AND OCCASIONAL BENIGN GLANDS AND MIMICKERS OF CANCER. THEREFORE, A POSITIVE P504S STAINING DOES NOT EQUATE TO PROSTATE CANCER. LUO, ET AL, CANCER RES 2002, 62(8):2220-6.",
+    "category": "PROSTATE",
+    "subcategory": "IMMUNOSTAINS"
+  },
+  {
+    "code": "NP63903",
+    "description": "NOTE: IN A SMALL FOCUS NEGATIVE STAINING FOR HIGH MOLECULAR WEIGHT CYTOKERATIN AND P63 IS NOT OF ITSELF DIAGNOSTIC OF CANCER.",
+    "category": "PROSTATE",
+    "subcategory": "IMMUNOSTAINS"
+  },
+  {
+    "code": "PP63903",
+    "description": "NOTE: STAINS FOR HIGH MOLECULAR WEIGHT CYTOKERATIN AND P63 ARE POSITIVE IN A PATCHY FASHION IN SOME OF THE GLANDS.",
+    "category": "PROSTATE",
+    "subcategory": "IMMUNOSTAINS"
+  },
+  {
+    "code": "NEG903",
+    "description": "NOTE: BY ITSELF, NEGATIVE STAINING FOR HIGH MOLECULAR WEIGHT CYTOKERATIN IN A SMALL FOCUS IS NOT DIAGNOSTIC OF CANCER.",
+    "category": "PROSTATE",
+    "subcategory": "IMMUNOSTAINS"
+  },
+  {
+    "code": "NEGP63",
+    "description": "NOTE: BY ITSELF, NEGATIVE STAINING FOR P63 IN A SMALL FOCUS OF GLANDS, AS SEEN IN THIS CASE, IS NOT NECESSARILY DIAGNOSTIC OF ADENOCARCINOMA.",
+    "category": "PROSTATE",
+    "subcategory": "IMMUNOSTAINS"
+  },
+  {
+    "code": "NEGRACE",
+    "description": "NOTE: THE IMMUNOHISTOCHEMICAL STAIN FOR ALPHA-METHYACYL-COA RACEMASE (P504S) IS NEGATIVE. HOWEVER, THIS MARKER IS NOT POSITIVE IN 100% OF PROSTATE CANCER; THEREFORE, A NEGATIVE STAINING DOESN'T RULE OUT PROSTATE CANCER. LUO, ET AL, CANCER RES 2002, 62(8):2220-6.",
+    "category": "PROSTATE",
+    "subcategory": "IMMUNOSTAINS"
+  },
+  {
+    "code": "PATCHY",
+    "description": "NOTE: STAINS FOR HIGH MOLECULAR WEIGHT CYTOKERATIN ARE POSITIVE IN A PATCHY FASHION IN SOME OF THE GLANDS.",
+    "category": "PROSTATE",
+    "subcategory": "IMMUNOSTAINS"
+  },
+  {
+    "code": "PP63NEW",
+    "description": "NOTE: STAINS FOR P63 ARE POSITIVE IN A PATCHY FASHION IN SOME OF THE GLANDS.",
+    "category": "PROSTATE",
+    "subcategory": "IMMUNOSTAINS"
+  },
+  {
+    "code": "BESTIHC",
+    "description": "THE ATYPICAL GLANDS ARE BEST SEEN ON THE IMMUNOHISTOCHEMICAL STAINED SLIDE(S).",
+    "category": "PROSTATE",
+    "subcategory": "IMMUNOSTAINS"
+  },
+  {
+    "code": "BADCOMBO",
+    "description": "NOTE: IMMUNOPEROXIDASE STAINS FOR HIGH MOLECULAR WEIGHT CYTOKERATIN, RACEMASE, AND P63 ARE NON-CONTRIBUTORY.",
+    "category": "PROSTATE",
+    "subcategory": "IMMUNOSTAINS"
+  },
+  {
+    "code": "BAD903",
+    "description": "NOTE: A STAIN FOR HIGH MOLECULAR WEIGHT CYTOKERATIN IS NON-CONTRIBUTORY.",
+    "category": "PROSTATE",
+    "subcategory": "IMMUNOSTAINS"
+  },
+  {
+    "code": "BADP63",
+    "description": "NOTE: A STAIN FOR P63 IS NON-CONTRIBUTORY.",
+    "category": "PROSTATE",
+    "subcategory": "IMMUNOSTAINS"
+  },
+  {
+    "code": "BADRACE",
+    "description": "NOTE: A STAIN FOR RACEMASE IS NON-CONTRIBUTORY.",
+    "category": "PROSTATE",
+    "subcategory": "IMMUNOSTAINS"
+  },
+  {
+    "code": "BADHISTO",
+    "description": "NOTE: IN PART DUE TO POOR CELLULAR PRESERVATION, A DEFINITIVE DIAGNOSIS CANNOT BE MADE.",
+    "category": "PROSTATE",
+    "subcategory": "IMMUNOSTAINS"
+  },
+  {
+    "code": "IHCWEAK",
+    "description": "PSA WAS REPEATED AT JHH DUE TO THE PRESENCE OF WEAK IMMUNOHISTOCHEMICAL STAINING FOR PSA IN THE OUTSIDE INSTITUTION'S POSITIVE CONTROL PROSTATE TISSUE. BECAUSE PSA IS USUALLY EXPRESSED AT LOWER LEVELS IN HIGH GRADE PROSTATE CARCINOMA WHEN COMPARED TO NORMAL PROSTATE TISSUE OR LOWER GRADE PROSTATE CANCER, A WEAK POSITIVE CONTROL MAY LEAD TO FALSE NEGATIVE STAINING IN HIGH GRADE PROSTATE CANCER.",
+    "category": "PROSTATE",
+    "subcategory": "IMMUNOSTAINS"
+  },
+  {
+    "code": "COMBOB9",
+    "description": "Note: A pin4 multiplex immunoperoxidase stains for high molecular weight cytokeratin and p63 demonstrate basal cells in the glands in question, whereas stains for racemase (a marker preferentially expressed in prostate cancer) are negative, supporting a benign diagnosis.",
+    "category": "PROSTATE",
+    "subcategory": "IMMUNOSTAINS"
+  },
+  {
+    "code": "POS903",
+    "description": "NOTE: STAINS FOR HIGH MOLECULAR WEIGHT CYTOKERATIN DEMONSTRATE POSITIVE STAINING FOR BASAL CELLS IN THE FOCUS IN QUESTION, RULING OUT CARCINOMA.",
+    "category": "PROSTATE",
+    "subcategory": "IMMUNOSTAINS"
+  },
+  {
+    "code": "POSP63",
+    "description": "NOTE: STAINS FOR P63 DEMONSTRATE POSITIVE STAINING FOR BASAL CELLS IN THE FOCUS IN QUESTION, RULING OUT CARCINOMA.",
+    "category": "PROSTATE",
+    "subcategory": "IMMUNOSTAINS"
+  },
+  {
+    "code": "POSRACE",
+    "description": "NOTE: THE IMMUNOHISTOCHEMICAL STAIN FOR ALPHA-METHYACYL-COA RACEMASE (P504S) IS POSITIVE. HOWEVER, THIS MARKER IS ALSO FOUND POSITIVE IN THE MAJORITY OF HIGH GRADE PROSTATIC INTRAEPITHELIAL NEOPLASIA AND OCCASIONAL BENIGN GLANDS AND MIMICKERS OF CANCER. THEREFORE, A POSITIVE P504S STAINING DOES NOT EQUATE TO PROSTATE CANCER. LUO, ET AL, CANCER RES 2002, 62(8):2220-6.",
+    "category": "PROSTATE",
+    "subcategory": "IMMUNOSTAINS"
+  },
+  {
+    "code": "FPOS903",
+    "description": "NOTE: SOME OF THE SMALL ATYPICAL GLANDS CONTAIN A PATCHY BASAL CELL LAYER ON IMMNOHISTOCHEMISTRY. THESE GLANDS REPRESENT EITHER OUTPOUCHINGS OFF OF HIGH GRADE INTRAEPITHELIAL NEOPLASIA OR RETENTION OF BASAL CELLS BY EARLY CANCER. OTHER SMALL ATYPICAL GLANDS ARE NEGATIVE FOR BASAL CELL MARKERS CONSISTENT WITH CARCINOMA. (AM J SURG PATHOL 26:1151-1160, 2002)",
+    "category": "PROSTATE",
+    "subcategory": "IMMUNOSTAINS"
+  },
+  {
+    "code": "ABERP63N",
+    "description": "NOTE: THE TUMOR STAINS ABERRANTLY FOR P63. IN SOME CASES, PROSTATE ADENOCARCINOMA EXPRESSING P63 SHOULD NOT BE ASSIGNED A GLEASON SCORE SINCE THEY CAN APPEAR MORPHOLOGICALLY AS HAVING A HIGH GLEASON SCORE DESPITE FAVORABLE FINDINGS AT RADICAL PROSTATECTOMY (AM J SURG PATHOL 2013 SEP;37(9):1401-6).",
+    "category": "PROSTATE",
+    "subcategory": "IMMUNOSTAINS"
+  },
+  {
+    "code": "ABERP63G",
+    "description": "NOTE: THE TUMOR STAINS ABERRANTLY FOR P63. (AM J SURG PATHOL 2013 SEP;37(9):1401-6).",
+    "category": "PROSTATE",
+    "subcategory": "IMMUNOSTAINS"
+  },
+  {
+    "code": "903NBC",
+    "description": "NOTE: ALTHOUGH STAINS ARE POSITIVE FOR HIGH MOLECULAR WEIGHT CYTOKERATIN, STAINING IS NOT IN A BASAL CELL DISTRIBUTION.",
+    "category": "PROSTATE",
+    "subcategory": "IMMUNOSTAINS"
+  },
+  {
+    "code": "ERG",
+    "description": "NOTE: THE DIAGNOSIS OF PROSTATE CANCER IS SUPPORTED BY A POSITIVE STAINING FOR ERG, A MARKER THAT IS EXPRESSED IN PROSTATE CANCER.",
+    "category": "PROSTATE",
+    "subcategory": "IMMUNOSTAINS"
+  },
+  {
+    "code": "NEGERG",
+    "description": "NOTE: THE IMMUNOHISTOCHEMICAL STAIN FOR ERG IS NEGATIVE. HOWEVER, THIS MARKER IS POSITIVE IN LESS THAN HALF OF PROSTATE CANCERS; THEREFORE, A NEGATIVE STAINING DOES NOT RULE OUT PROSTATE CANCER.",
+    "category": "PROSTATE",
+    "subcategory": "IMMUNOSTAINS"
+  },
+  {
+    "code": "PIN4PLEX",
+    "description": "THE HIGH MOLECULAR WEIGHT CYTOKERATIN, P63 AND RACEMASE IMMUNOSTAINS WERE PERFORMED AS A MULTIPLEX.",
+    "category": "PROSTATE",
+    "subcategory": "IMMUNOSTAINS"
+  },
+  {
+    "code": "PPOS",
+    "description": "Immunostaining of tumor on Part X shows PTEN protein is intact in sampled tumor glands. See Note. Note: Intact staining for the PTEN tumor suppressor protein evaluated by immunohistochemistry (IHC) is associated with lack of deletion of the PTEN gene and has been associated with several measures of favorable prostate cancer outcomes including lower Gleason score and pathologic stage at radical prostatectomy, lower risk of PSA recurrence after primary treatment for localized disease and lower risk of upgrading for Gleason score 6 needle biopsies at radical prostatectomy when compared to tumors with PTEN loss (1,2,3,4). Studies in a conservatively managed population as well as a population treated by radical prostatectomy also suggest intact PTEN by IHC is associated with a lower risk of lethal prostate cancer when compared to tumors with PTEN loss (5,6). Biomarkers studied may demonstrate intra- or inter-focal tumor heterogeneity and are limited by sampling error as more aggressive tumor may not have been sampled or evaluated by the biopsy procedure. References: 1) Lotan TL et al. Clin Cancer Res. 17:6563-73, 2011; 2) Lotan TL et al. Mod Pathol 29:904-14, 2016; 3) Lotan TL et al. Eur Urol Focus. 2:180-188, 2016; 4) Lotan TL et al. Mod Pathol. 28:128-37, 2015; 5) Cuzick J et al. Br J Cancer. 108:2582-9, 2013; 6) Ahearn TU et al. JNCI. 108(2), 2015.",
+    "category": "PROSTATE",
+    "subcategory": "IMMUNOSTAINS"
+  },
+  {
+    "code": "PNEGEPOS",
+    "description": "Immunostaining of tumor on Part X shows PTEN protein is (heterogeneously/homogeneously) lost in sampled tumor glands and ERG protein is expressed. See Note. Note: Loss of the PTEN tumor suppressor protein evaluated by immunohistochemistry (IHC) is associated with genomic deletion of the PTEN gene and has been associated with several measures of unfavorable prostate cancer outcomes, including higher Gleason score and pathologic stage at radical prostatectomy, higher risk of PSA recurrence after primary treatment for localized disease and higher risk of upgrading for Gleason score 6 needle biopsies at radical prostatectomy when compared to tumors without PTEN loss (1,2,3,4). Studies in a conservatively managed population as well as a population treated by radical prostatectomy also suggest that tumors with PTEN loss are associated with a higher risk of lethal prostate cancer when compared to tumors with intact PTEN (5,6), however the magnitude of this increased risk may be less significant in ERG-positive tumors, such as this one (6,7). Evaluation of ERG oncoprotein overexpression measured by immunohistochemistry has been validated as a sensitive and specific method to detect ERG gene fusions (8). Biomarkers studied may demonstrate intra- or inter-focal tumor heterogeneity and are limited by sampling error. References: 1) Lotan TL et al. Clin Cancer Res. 17:6563-73, 2011; 2) Lotan TL et al. Mod Pathol 29:904-14, 2016; 3) Lotan TL et al. Eur Urol Focus. 2:180-188, 2016; 4) Lotan TL et al. Mod Pathol. 28:128-37, 2015; 5) Cuzick J et al. Br J Cancer. 108:2582-9, 2013; 6) Ahearn TU et al. JNCI. 108(2), 2015; 7) Reid AH et al. Br J Can. 102:678-84, 2010; 8) Pettersson A et al, Can Epi Bio Prev. 21:1497-509, 2012.",
+    "category": "PROSTATE",
+    "subcategory": "IMMUNOSTAINS"
+  },
+  {
+    "code": "PNEGENEG",
+    "description": "Immunostaining of tumor on Part *** and *** shows PTEN protein is (heterogeneously) lost in sampled tumor glands and ERG protein is negative. See Note. Note: Loss of the PTEN tumor suppressor protein evaluated by immunohistochemistry (IHC) is associated with genomic deletion of the PTEN gene and has been associated with several measures of unfavorable prostate cancer outcomes, including higher Gleason score and pathologic stage at radical prostatectomy, higher risk of PSA recurrence after primary treatment for localized disease and higher risk of upgrading for Gleason score 6 needle biopsies at radical prostatectomy when compared to tumors without PTEN loss (1,2,3,4). Studies in a conservatively managed population as well as a population treated by radical prostatectomy also suggest that tumors with PTEN loss are associated with a higher risk of lethal prostate cancer when compared to tumors with intact PTEN (5,6), however the magnitude of this increased risk may be less significant in ERG-positive tumors (6,7). Evaluation of ERG oncoprotein overexpression measured by immunohistochemistry has been validated as a sensitive and specific method to detect ERG gene fusions (8). Biomarkers studied may demonstrate intra- or inter-focal tumor heterogeneity and are limited by sampling error. References: 1) Lotan TL et al. Clin Cancer Res. 17:6563-73, 2011; 2) Lotan TL et al. Mod Pathol 29:904-14, 2016; 3) Lotan TL et al. Eur Urol Focus. 2:180-188, 2016; 4) Lotan TL et al. Mod Pathol. 28:128-37, 2015; 5) Cuzick J et al. Br J Cancer. 108:2582-9, 2013; 6) Ahearn TU et al. JNCI. 108(2), 2015; 7) Reid AH et al. Br J Can. 102:678-84, 2010; 8) Pettersson A et al, Can Epi Bio Prev. 21:1497-509, 2012.",
+    "category": "PROSTATE",
+    "subcategory": "IMMUNOSTAINS"
+  },
+  {
+    "code": "PPOSEPOS",
+    "description": "Immunostaining of tumor on Part X shows PTEN protein is intact in sampled tumor glands and ERG protein is expressed. See Note. Note: Intact staining for the PTEN tumor suppressor protein evaluated by immunohistochemistry (IHC) is associated with lack of deletion of the PTEN gene and has been associated with several measures of favorable prostate cancer outcomes including lower Gleason score and pathologic stage at radical prostatectomy, lower risk of PSA recurrence after primary treatment for localized disease and lower risk of upgrading for Gleason score 6 needle biopsies at radical prostatectomy when compared to tumors with PTEN loss (1,2,3,4). Studies in a conservatively managed population as well as a population treated by radical prostatectomy also suggest intact PTEN by IHC is associated with a lower risk of lethal prostate cancer when compared to tumors with PTEN loss (5,6). Evaluation of ERG oncoprotein overexpression measured by immunohistochemistry has been validated as a sensitive and specific method to detect ERG gene fusions (7). However, by itself in radical prostatectomy specimens, ERG expression is not associated with prostate cancer recurrence or mortality (7). Biomarkers studied may demonstrate intra- or inter-focal tumor heterogeneity and are limited by sampling error as more aggressive tumor may not have been sampled or evaluated by the biopsy procedure. References: 1) Lotan TL et al. Clin Cancer Res. 17:6563-73, 2011; 2) Lotan TL et al. Mod Pathol 29:904-14, 2016; 3) Lotan TL et al. Eur Urol Focus. 2:180-188, 2016; 4) Lotan TL et al. Mod Pathol. 28:128-37, 2015; 5) Cuzick J et al. Br J Cancer. 108:2582-9, 2013; 6) Ahearn TU et al. JNCI. 108(2), 2015; 7) Pettersson A et al, Can Epi Bio Prev. 21:1497-509, 2012.",
+    "category": "PROSTATE",
+    "subcategory": "IMMUNOSTAINS"
+  },
+  {
+    "code": "PTENPEN",
+    "description": "PTEN/ERG immunostaining is pending and will be reported in an addendum.",
+    "category": "PROSTATE",
+    "subcategory": "IMMUNOSTAINS"
+  },
+  {
+    "code": "MMRINTNEW",
+    "description": "Immunohistochemistry for mismatch repair (MMR) proteins (MLH1, PMS2, MSH2 and MSH6) shows retained nuclear expression of MMR proteins in neoplastic cells (a normal result).",
+    "category": "PROSTATE",
+    "subcategory": "IMMUNOSTAINS"
+  },
+  {
+    "code": "INTACTMMR",
+    "description": "This immunoprofile is most consistent with intact mismatch repair (MMR) in this case. However, rare pathogenic mutations may lead to MMR protein dysfunction with intact immunostaining. If there is high clinical suspicion for an MMR defect, tumor and/or germline sequencing for MMR genes may be helpful.",
+    "category": "PROSTATE",
+    "subcategory": "IMMUNOSTAINS"
+  },
+  {
+    "code": "MLH1",
+    "description": "This immunoprofile is most consistent with underlying genomic inactivation of the MLH1 gene in tumor cells. Germline testing with genetic counseling is recommended to exclude Lynch Syndrome. Somatic tumor sequencing with copy number assessment and methylation analyses may be helpful to confirm genomic inactivation of MLH1, establish the tumor mutation burden (TMB) and test for microsatellite instability (MSI) status.",
+    "category": "PROSTATE",
+    "subcategory": "IMMUNOSTAINS"
+  },
+  {
+    "code": "MSH6",
+    "description": "This immunoprofile is most consistent with underlying genomic inactivation of the MSH6 gene in tumor cells. Germline testing with genetic counseling is recommended to exclude Lynch Syndrome. Somatic tumor sequencing with copy number assessment may be helpful to confirm genomic inactivation of MSH6, establish the tumor mutation burden (TMB) and test for microsatellite instability (MSI) status.",
+    "category": "PROSTATE",
+    "subcategory": "IMMUNOSTAINS"
+  },
+  {
+    "code": "MSH2",
+    "description": "This immunoprofile is most consistent with underlying genomic inactivation of the MSH2 gene in tumor cells. Germline testing with genetic counseling is recommended to exclude Lynch Syndrome. Somatic tumor sequencing with copy number assessment may be helpful to confirm genomic inactivation of MSH2, establish the tumor mutation burden (TMB) and test for microsatellite instability (MSI) status.",
+    "category": "PROSTATE",
+    "subcategory": "IMMUNOSTAINS"
+  },
+  {
+    "code": "PMS2",
+    "description": "This immunoprofile is most consistent with underlying genomic inactivation of the PMS2 gene in tumor cells. Germline testing with genetic counseling is recommended to exclude Lynch Syndrome. Somatic tumor sequencing with copy number assessment may be helpful to confirm genomic inactivation of PMS2, establish the tumor mutation burden (TMB) and test for microsatellite instability (MSI) status.",
+    "category": "PROSTATE",
+    "subcategory": "IMMUNOSTAINS"
+  },
+  {
+    "code": "BPT",
+    "description": "BENIGN PROSTATE TISSUE.",
+    "category": "PROSTATE",
+    "subcategory": "BENIGN PROSTATE"
+  },
+  {
+    "code": "BFM",
+    "description": "BENIGN FIBROMUSCULAR TISSUE.",
+    "category": "PROSTATE",
+    "subcategory": "BENIGN PROSTATE"
+  },
+  {
+    "code": "BPH",
+    "description": "BENIGN PROSTATIC HYPERPLASIA.",
+    "category": "PROSTATE",
+    "subcategory": "BENIGN PROSTATE"
+  },
+  {
+    "code": "CROWDED",
+    "description": "PROSTATE TISSUE WITH FOCUS OF BENIGN CROWDED GLANDS.",
+    "category": "PROSTATE",
+    "subcategory": "BENIGN PROSTATE"
+  },
+  {
+    "code": "SVED",
+    "description": "BENIGN PORTION OF SEMINAL VESICLE/EJACULTORY DUCT. .AMYLSV = The seminal vesicles show subepithelial deposits consistent with amyloid. See note. Note: Localized seminal vesicle amyloidosis is a common incidental finding in radical prostatectomies. It is characterized by depots of semenogelin 1 ( a seminal vesicle protein) subjacent to glandular epithelium, is asymptomatic, and generally does not warrant formal investigation for systemic amyloidosis unless the amyloid is also present within blood vessel walls (not seen here).",
+    "category": "PROSTATE",
+    "subcategory": "BENIGN PROSTATE"
+  },
+  {
+    "code": "BCNUC",
+    "description": "BENIGN PROSTATIC TISSUE WITH BASAL CELLS SHOWING PROMINENT NUCLEOLI.",
+    "category": "PROSTATE",
+    "subcategory": "BENIGN PROSTATE"
+  },
+  {
+    "code": "CZ",
+    "description": "BENIGN PROSTATE TISSUE WITH CENTRAL ZONE HISTOLOGY. SEE NOTE. NOTE: CENTRAL ZONE HISTOLOGY, USUALLY SEE IN BIOPSIES FROM THE PROSTATIC BASE, IS CHARACTERIZED BY TALL COLUMNAR CELLS WITH EOSINOPHILIC CYTOPLASM, A PROMINENT BASAL CELL LAYER, AND LACK OF CYTOLOGIC ATYPIA. CENTRAL ZONE HISTOLOGY IS A RECENTLY DESCRIBED MIMICKER OF PROSTATIC INTRAEPITHELIAL NEOPLASIA (HUM PATH 33:518-523, 2002).",
+    "category": "PROSTATE",
+    "subcategory": "BENIGN PROSTATE"
+  },
+  {
+    "code": "PTAT",
+    "description": "BENIGN PROSTATE TISSUE WITH PARTIAL ATROPHY.",
+    "category": "PROSTATE",
+    "subcategory": "BENIGN PROSTATE"
+  },
+  {
+    "code": "BPTAT",
+    "description": "BENIGN PROSTATE TISSUE WITH POST-ATROPHIC HYPERPLASIA.",
+    "category": "PROSTATE",
+    "subcategory": "BENIGN PROSTATE"
+  },
+  {
+    "code": "ADENOSIS",
+    "description": "NOTE: THIS CASE IS CHARACTERIZED BY A FAIRLY WELL-CIRCUMSCRIBED COLLECTION OF CLOSE-PACKED GLANDS OF DIFFERENT SIZES. THE DIAGNOSIS OF ADENOSIS RESTS ON THE NUCLEAR AND CYTOPLASMIC SIMILARITY OF THE SMALL, CROWDED GLANDS TO ADMIXED LARGER AND MORE RECOGNIZABLY BENIGN GLANDS. ALTHOUGH ADENOSIS MIMICS INFILTRATING ADENOCARCINOMA ARCHITECTURALLY, IT HAS NOT BEEN SHOWN TO HAVE ANY ASSOCIATION TO CARCINOMA. AM. J. SURG. PATHOL. 18:863-870, 1994. AM. J. SURG. PATHOL. 19:737-747, 1995",
+    "category": "PROSTATE",
+    "subcategory": "BENIGN PROSTATE"
+  },
+  {
+    "code": "MADENOS",
+    "description": "NOTE: THIS CASE IS CHARACTERIZED BY MULTIPLE FOCI OF FAIRLY WELL-CIRCUMSCRIBED COLLECTION OF CLOSE-PACKED GLANDS OF DIFFERENT SIZES. THE DIAGNOSIS OF ADENOSIS RESTS ON THE NUCLEAR AND CYTOPLASMIC SIMILARITY OF THE SMALL, CROWDED GLANDS TO ADMIXED LARGER AND MORE RECOGNIZABLY BENIGN GLANDS. ALTHOUGH ADENOSIS MIMICS INFILTRATING ADENOCARCINOMA ARCHITECTURALLY, IT HAS NOT BEEN SHOWN TO HAVE ANY ASSOCIATION TO CARCINOMA. AM. J. SURG. PATHOL. 18:863-870, 1994. AM. J. SURG. PATHOL. 19:737-747, 1995",
+    "category": "PROSTATE",
+    "subcategory": "BENIGN PROSTATE"
+  },
+  {
+    "code": "PALE",
+    "description": "NOTE: THERE ARE SEVERAL SMALL PALE STAINING GLANDS WHICH STAND OUT FROM THE ADJACENT PROSTATE GLANDS. ALTHOUGH SMALL, THESE GLANDS LACK OTHER FEATURES OF PROSTATE CARCINOMA, SUCH AS DARK CYTOPLASM, NUCLEAR ENLARGEMENT AND PROMINENT NUCLEOLI. IN OUR EXPERIENCE, IMMUNOSTAINS FOR HIGH MOLECULAR WEIGHT CYTOKERATIN MAY BE NEGATIVE IN SUCH BENIGN PALE GLANDS.",
+    "category": "PROSTATE",
+    "subcategory": "BENIGN PROSTATE"
+  },
+  {
+    "code": "FLP",
+    "description": "NOTE: THROUGHOUT THESE BIOPSIES, THERE ARE SCATTERED FOCI OF MILDLY ATYPICAL GLANDS. IT MAY BE THAT THIS PATIENT'S \"NORMAL\" PROSTATE HAS AN ABNORMAL MORPHOLOGY CONSISTING OF CLUSTERS OF SMALL MILDLY ATYPICAL GLANDS. WE HAVE SEEN SEVERAL PATIENTS WHOSE PROSTATES SHOW SIMILAR MORPHOLOGY WHERE, ON REPEAT BIOPSY, THERE APPEARS TO BE AN INCREASED RISK OF CANCER. REPEAT BIOPSY IS RECOMMENDED. REFERENCE: DIFFUSE ADENOSIS OF THE PERIPHERAL ZONE IN PROSTATE NEEDLE BIOPSY AND PROSTATECTOMY SPECIMENS. AM. J. SURG. PATHOL. 2008 32:1360-6.",
+    "category": "PROSTATE",
+    "subcategory": "BENIGN PROSTATE"
+  },
+  {
+    "code": "CRYST",
+    "description": "NOTE: STUDIES FROM THIS INSTITUTION HAVE DEMONSTRATED THAT THE FINDING OF CRYSTALLOIDS IN BENIGN GLANDS IS NOT ASSOCIATED WITH A HIGHER RISK OF ADENOCARCINOMA ON SUBSEQUENT BIOPSY.",
+    "category": "PROSTATE",
+    "subcategory": "BENIGN PROSTATE"
+  },
+  {
+    "code": "FUSCIN",
+    "description": "NOTE: LIPOFUSCIN MAY BE SEEN IN BENIGN PROSTATE GLANDS, LESS COMMONLY IN HIGH GRADE PIN, AND RARELY IN PROSTATE CANCER. THE GLANDS WITH PIGMENT IN THIS CASE LACK THE ARCHITECTURAL PATTERN AND CYTOLOGIC FEATURES OF SEMINAL VESICLES.",
+    "category": "PROSTATE",
+    "subcategory": "BENIGN PROSTATE"
+  },
+  {
+    "code": "GRIN",
+    "description": "THIS GRANULOMATOUS PROCESS IS MOST LIKELY INFECTIOUS. IF THIS PATIENT DOES NOT HAVE A HISTORY OF BCG TREATMENT, SPECIAL STAINS FOR MICRO-ORGANISMS SHOULD BE PERFORMED AT THE OUTSIDE INSTITUTION.",
+    "category": "PROSTATE",
+    "subcategory": "BENIGN PROSTATE"
+  },
+  {
+    "code": "NSGP",
+    "description": "NON SPECIFIC GRANULOMATOUS PROSTATITIS",
+    "category": "PROSTATE",
+    "subcategory": "BENIGN PROSTATE"
+  },
+  {
+    "code": "VMGH",
+    "description": "VERUMONTANUM MUCOSAL GLAND HYPERPLASIA.",
+    "category": "PROSTATE",
+    "subcategory": "BENIGN PROSTATE"
+  },
+  {
+    "code": "ATYP",
+    "description": "PROSTATE TISSUE WITH SMALL FOCUS OF ATYPICAL GLANDS, SUSPICIOUS FOR LOW GRADE ADENOCARCINOMA. SEE NOTE. NOTE: ALTHOUGH THESE FINDINGS ARE ATYPICAL AND SUSPICIOUS FOR ADENOCARCINOMA, THERE IS INSUFFICIENT CYTOLOGIC AND/OR ARCHITECTURAL ATYPIA TO ESTABLISH A DEFINITIVE DIAGNOSIS. FOLLOW UP IS WARRANTED WITH SERUM OR URINE TESTS, IMAGING AND, IN SOME CASES, REPEAT BIOPSY WITH RELATIVE INCREASED SAMPLING OF THE ATYPICAL SITE MAY BE RECOMMENDED.",
+    "category": "PROSTATE",
+    "subcategory": "BENIGN PROSTATE"
+  },
+  {
+    "code": "ATYPHI",
+    "description": "PROSTATE TISSUE WITH SMALL FOCUS OF ATYPICAL GLANDS, HIGHLY SUSPICIOUS FOR LOW GRADE ADENOCARCINOMA. SEE NOTE. NOTE: ALTHOUGH THESE FINDINGS ARE HIGHLY ATYPICAL AND SUSPICIOUS FOR ADENOCARCINOMA, THERE IS INSUFFICIENT CYTOLOGIC AND/OR ARCHITECTURAL ATYPIA TO ESTABLISH A DEFINITIVE DIAGNOSIS. FOLLOW UP IS WARRANTED WITH SERUM OR URINE TESTS, IMAGING AND, IN SOME CASES, REPEAT BIOPSY WITH RELATIVE INCREASED SAMPLING OF THE ATYPICAL SITE MAY BE RECOMMENDED.",
+    "category": "PROSTATE",
+    "subcategory": "BENIGN PROSTATE"
+  },
+  {
+    "code": "ATYPLOW",
+    "description": "PROSTATE TISSUE WITH SMALL FOCUS OF MILDLY ATYPICAL GLANDS.",
+    "category": "PROSTATE",
+    "subcategory": "BENIGN PROSTATE"
+  },
+  {
+    "code": "ATYPNN",
+    "description": "PROSTATE TISSUE WITH SMALL FOCUS OF ATYPICAL GLANDS, SUSPICIOUS FOR LOW GRADE ADENOCARCINOMA.",
+    "category": "PROSTATE",
+    "subcategory": "BENIGN PROSTATE"
+  },
+  {
+    "code": "PINATYP",
+    "description": "FOCUS OF HIGH-GRADE PIN WITH ADJACENT SMALL ATYPICAL GLANDS. SEE NOTE. NOTE: ADJACENT TO GLANDS OF HIGH-GRADE PIN, THERE ARE A FEW SMALL ADJACENT ATYPICAL GLANDS. WHILE THESE SMALL GLANDS MAY REPRESENT A MICROSCOPIC FOCUS OF LOW GRADE ADENOCARCINOMA, WE CAN NOT EXCLUDE THAT THEY REPRESENT A TANGENTIAL SECTION OR OUTPOUCHINGS OF THE ADJACENT PIN GLANDS. FOLLOW UP IS WARRANTED WITH SERUM OR URINE TESTS, IMAGING AND, IN SOME CASES, REPEAT BIOPSY WITH RELATIVE INCREASED SAMPLING OF THE PIN SITES MAY BE RECOMMENDED.",
+    "category": "PROSTATE",
+    "subcategory": "BENIGN PROSTATE"
+  },
+  {
+    "code": "ATYPIN",
+    "description": "HIGH GRADE PIN WITH ADJACENT SMALL ATYPICAL GLANDS WHERE IT IS DIFFICULT TO DETERMINE WHETHER THESE ADJACENT SMALL ATYPICAL GLANDS REPRESENT OUTPOUCHINGS FROM ADJACENT HIGH GRADE PIN OR REPRESENT ASSOCIATED FOCAL LOW GRADE ADENOCARCINOMA.",
+    "category": "PROSTATE",
+    "subcategory": "BENIGN PROSTATE"
+  },
+  {
+    "code": "HISUSP",
+    "description": "FINDINGS ARE HIGHLY SUSPICIOUS FOR CARCINOMA.",
+    "category": "PROSTATE",
+    "subcategory": "BENIGN PROSTATE"
+  },
+  {
+    "code": "ATYPOLD",
+    "description": "PROSTATE TISSUE WITH SMALL FOCUS OF ATYPICAL GLANDS, SUSPICIOUS FOR CARCINOMA. SEE NOTE. NOTE: ALTHOUGH THESE FINDINGS ARE ATYPICAL AND SUSPICIOUS FOR ADENOCARCINOMA, THERE IS INSUFFICIENT CYTOLOGIC AND/OR ARCHITECTURAL ATYPIA TO ESTABLISH A DEFINITIVE DIAGNOSIS.",
+    "category": "PROSTATE",
+    "subcategory": "BENIGN PROSTATE"
+  },
+  {
+    "code": "NOCAAT",
+    "description": "DUE TO ATROPHIC FEATURES, A DEFINITIVE DIAGNOSIS CANNOT BE MADE.",
+    "category": "PROSTATE",
+    "subcategory": "BENIGN PROSTATE"
+  },
+  {
+    "code": "NOCAAD",
+    "description": "ADENOSIS CANNOT BE EXCLUDED WITH CERTAINTY.",
+    "category": "PROSTATE",
+    "subcategory": "BENIGN PROSTATE"
+  },
+  {
+    "code": "NOCAPIN",
+    "description": "HIGH GRADE PIN CANNOT BE EXCLUDED WITH CERTAINTY.",
+    "category": "PROSTATE",
+    "subcategory": "BENIGN PROSTATE"
+  },
+  {
+    "code": "NOCAINF",
+    "description": "DUE TO THE PRESENCE OF INFLAMMATION, A DEFINITIVE DIAGNOSIS CANNOT BE MADE.",
+    "category": "PROSTATE",
+    "subcategory": "BENIGN PROSTATE"
+  },
+  {
+    "code": "NOCACRU",
+    "description": "IN PART DUE TO MECHANICAL DISTORTION, A DEFINITIVE DIAGNOSIS CANNOT BE MADE.",
+    "category": "PROSTATE",
+    "subcategory": "BENIGN PROSTATE"
+  },
+  {
+    "code": "PIN",
+    "description": "HIGH GRADE PROSTATIC INTRAEPITHELIAL NEOPLASIA",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATIC INTRAEPITHELIAL NEOPLASIA"
+  },
+  {
+    "code": "LGPIN",
+    "description": "NOTE: THERE ARE FOCI WHICH MAY REPRESENT LOW GRADE PIN. HOWEVER, WE DO NOT DIAGNOSE LOW GRADE PIN SINCE ITS RECOGNITION IS SUBJECTIVE AND IT LACKS CLINICAL RELEVANCE.",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATIC INTRAEPITHELIAL NEOPLASIA"
+  },
+  {
+    "code": "HGPIN",
+    "description": "NOTE: THE MEDIAN RISK RECORDED IN THE LITERATURE FOR CANCER FOLLOWING THE DIAGNOSIS OF HGPIN ON NEEDLE BIOPSY IS 24.1%, WHICH IS NOT MUCH HIGHER THAN THE RISK REPORTED IN THE LITERATURE FOR A REPEAT BIOPSY FOLLOWING A BENIGN DIAGNOSIS. THE MAJORITY OF PUBLICATIONS WHICH HAVE EXAMINED IN THE SAME STUDY THE RISK OF CANCER FOLLOWING A NEEDLE BIOPSY DIAGNOSIS OF HGPIN TO THE RISK OF CANCER FOLLOWING A BENIGN DIAGNOSIS ON NEEDLE BIOPSY HAVE SHOWN NO DIFFERENCES BETWEEN THE 2 GROUPS. CLINICAL PARAMETERS DO NOT HELP IN STRATIFYING WHICH MEN WITH HGPIN ARE AT INCREASED RISK OF BEING DIAGNOSED WITH CANCER. A MAJOR FACTOR CONTRIBUTING TO THE DECREASED INCIDENCE OF CANCER FOLLOWING A DIAGNOSIS OF HGPIN ON NEEDLE BIOPSY IN THE CONTEMPORARY ERA RELATES TO INCREASED NEEDLE BIOPSY CORE SAMPLING, WHICH DETECTS MANY ASSOCIATED CANCERS ON THE INITIAL BIOPSY SUCH THAT RE-BIOPSY, EVEN WITH GOOD SAMPLING, DOES NOT DETECT MANY ADDITIONAL CANCERS. IT IS RECOMMENDED THAT MEN DO NOT NEED A ROUTINE REPEAT NEEDLE BIOPSY WITHIN THE FIRST YEAR FOLLOWING THE DIAGNOSIS OF HGPIN ON EXTENDED BIOPSY. IT MAY BE REASONABLE TO PERFORM A REPEAT BIOPSY THREE YEARS FOLLOWING AN INITIAL HGPIN DIAGNOSIS ON NEEDLE BIOPSY AS A RESULT OF THE UNCERTAINTY AS TO THE LONG-TERM SIGNIFICANCE OF THIS FINDING. [JOURNAL OF UROLOGY (MARCH) 175:820-34, 2006 & JOURNAL OF UROLOGY (JANUARY) 175: 121-4, 2006.]",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATIC INTRAEPITHELIAL NEOPLASIA"
+  },
+  {
+    "code": "PINDCIS",
+    "description": "ATYPICAL GLANDS SURROUNDED BY BASAL CELLS WHERE THE DIFFERENTIAL DIAGNOSIS IS BETWEEN HIGH GRADE PROSTATIC INTRAEPITHELIAL NEOPLASIA AND INTRADUCTAL CARCINOMA OF THE PROSTATE. REPEAT BIOPSY IS RECOMMENDED WITH RELATIVE INCREASED SAMPLING OF THE INITIAL ATYPICAL SITE.",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATIC INTRAEPITHELIAL NEOPLASIA"
+  },
+  {
+    "code": "AIPDCIS",
+    "description": "ATYPICAL INTRADUCTAL PROLIFERATION (AIP). SEE NOTE: NOTE: AIP HAS GREATER ARCHITECTURAL COMPLEXITY AND/OR CYTOLOGICAL ATYPIA THAN TYPICAL HIGH-GRADE PIN, YET FALLS SHORT OF THE STRICT CRITERIA FOR INTRADUCTAL CARCINOMA OF THE PROSTATE. CONSIDERATION SHOULD BE GIVEN TO PERFORMING A REPEAT BIOPSY.",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATIC INTRAEPITHELIAL NEOPLASIA"
+  },
+  {
+    "code": "AIPDCISNN",
+    "description": "ATYPICAL INTRADUCTAL PROLIFERATION (AIP). SEE NOTE: NOTE: AIP HAS GREATER ARCHITECTURAL COMPLEXITY AND/OR CYTOLOGICAL ATYPIA THAN TYPICAL HIGH-GRADE PIN, YET FALLS SHORT OF THE STRICT CRITERIA FOR INTRADUCTAL CARCINOMA OF THE PROSTATE.",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATIC INTRAEPITHELIAL NEOPLASIA"
+  },
+  {
+    "code": "DUCTPIN",
+    "description": "PROSTATE TISSUE WITH ATYPICAL GLANDS. SEE NOTE. NOTE: THIS CASE IS CHARACTERIZED BY CROWDED GLANDS WITH A COMPLEX PAPILLARY ARCHITECTURE AND CYTOLOGIC ATYPIA. THE DIFFERENTIAL DIAGNOSIS IS BETWEEN HIGH GRADE PROSTATIC INTRAEPITHELIAL NEOPLASIA (HGPIN) AND DUCTAL ADENOCARCINOMA. THE QUANTITY AND/OR COMPLEXITY OF THESE GLANDS IS BEYOND WHAT IS TYPICALLY SEEN IN HGPIN, HOWEVER THE MORPHOLOGIC FEATURES ARE INSUFFICIENT FOR A DIAGNOSIS OF DUCTAL ADENOCARCINOMA. REPEAT BIOPSY IS RECOMMENDED WITH RELATIVE INCREASED SAMPLING OF THE INITIAL ATYPICAL SITE.",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATIC INTRAEPITHELIAL NEOPLASIA"
+  },
+  {
+    "code": "IN5",
+    "description": "INVOLVING 5% OF ONE (1) CORE",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "IN10",
+    "description": "INVOLVING 10% OF ONE (1) CORE",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "IN20",
+    "description": "INVOLVING 20% OF ONE (1) CORE",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "IN30",
+    "description": "INVOLVING 30% OF ONE (1) CORE",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "IN40",
+    "description": "INVOLVING 40% OF ONE (1) CORE",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "IN50",
+    "description": "INVOLVING 50% OF ONE (1) CORE",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "IN60",
+    "description": "INVOLVING 60% OF ONE (1) CORE",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "IN70",
+    "description": "INVOLVING 70% OF ONE (1) CORE",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "IN80",
+    "description": "INVOLVING 80% OF ONE (1) CORE",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "IN90",
+    "description": "INVOLVING 90% OF ONE (1) CORE",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "IN100",
+    "description": "INVOLVING 100% OF ONE (1) CORE",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "DIN10",
+    "description": "DISCONTINUOUSLY INVOLVING 10% OF ONE (1) CORE",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "DIN20",
+    "description": "DISCONTINUOUSLY INVOLVING 20% OF ONE (1) CORE",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "DIN30",
+    "description": "DISCONTINUOUSLYINVOLVING 30% OF ONE (1) CORE",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "DIN40",
+    "description": "DISCONTINUOUSLY INVOLVING 40% OF ONE (1) CORE",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "DIN50",
+    "description": "DISCONTINUOUSLY INVOLVING 50% OF ONE (1) CORE",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "DIN60",
+    "description": "DISCONTINUOUSLY INVOLVING 60% OF ONE (1) CORE",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "DIN70",
+    "description": "DISCONTINUOUSLYINVOLVING 70% OF ONE (1) CORE",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "DIN80",
+    "description": "DISCONTINUOUSLY INVOLVING 80% OF ONE (1) CORE",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "DIN90",
+    "description": "DISCONTINUOUSLYINVOLVING 90% OF ONE (1) CORE",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "DIN100",
+    "description": "DISCONTINUOUSLY INVOLVING 100% OF ONE (1) CORE",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "DI",
+    "description": "DISCONTINUOUSLY INVOLVING",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "FRAGS",
+    "description": "OF THE TOTAL FRAGMENTED SPECIMEN",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "336",
+    "description": "PROSTATIC ADENOCARCINOMA, GLEASON SCORE 3 + 3 = 6 (GRADE GROUP 1).",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "347",
+    "description": "PROSTATIC ADENOCARCINOMA, GLEASON SCORE 3 + 4 = 7 (GRADE GROUP 2)",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "437",
+    "description": "PROSTATIC ADENOCARCINOMA, GLEASON SCORE 4 + 3 = 7 (GRADE GROUP 3)",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "448",
+    "description": "PROSTATIC ADENOCARCINOMA, GLEASON SCORE 4 + 4 = 8 (GRADE GROUP 4)",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "358",
+    "description": "PROSTATIC ADENOCARCINOMA, GLEASON SCORE 3 + 5 = 8 (GRADE GROUP 4)",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "538",
+    "description": "PROSTATIC ADENOCARCINOMA, GLEASON SCORE 5 + 3 = 8 (GRADE GROUP 4)",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "459",
+    "description": "PROSTATIC ADENOCARCINOMA, GLEASON SCORE 4 + 5 = 9 (GRADE GROUP 5)",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "549",
+    "description": "PROSTATIC ADENOCARCINOMA, GLEASON SCORE 5 + 4 = 9 (GRADE GROUP 5)",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "5510",
+    "description": "PROSTATIC ADENOCARCINOMA, GLEASON SCORE 5 + 5 = 10 (GRADE GROUP 5)",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "SMALLF6",
+    "description": "SMALL FOCUS OF PROSTATIC ADENOCARCINOMA, GLEASON SCORE 3+3=6 (GRADE GROUP 1), INVOLVING LESS THAN 5% OF ONE (1) CORE.",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "SMALLF34",
+    "description": "SMALL FOCUS OF PROSTATIC ADENOCARCINOMA, GLEASON SCORE 3+4=7 (GRADE GROUP 2), INVOLVING LESS THAN 5% OF ONE (1) CORE.",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "SMALLF43",
+    "description": "SMALL FOCUS OF PROSTATIC ADENOCARCINOMA, GLEASON SCORE 4+3=7 (GRADE GROUP 3), INVOLVING LESS THAN 5% OF ONE (1) CORE.",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "SMALLF44",
+    "description": "SMALL FOCUS OF PROSTATIC ADENOCARCINOMA, GLEASON SCORE 4+4=8 (GRADE GROUP 4), INVOLVING LESS THAN 5% OF ONE (1) CORE.",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "SMALLF45",
+    "description": "SMALL FOCUS OF PROSTATIC ADENOCARCINOMA, GLEASON SCORE 4+5=9 (GRADE GROUP 5), INVOLVING LESS THAN 5% OF ONE (1) CORE.",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "SMALLF54",
+    "description": "SMALL FOCUS OF PROSTATIC ADENOCARCINOMA, GLEASON SCORE 5+4=9 (GRADE GROUP 5), INVOLVING LESS THAN 5% OF ONE (1) CORE.",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "SMALLF55",
+    "description": "SMALL FOCUS OF PROSTATIC ADENOCARCINOMA, GLEASON SCORE 5+5=10 (GRADE GROUP 5), INVOLVING LESS THAN 5% OF ONE (1) CORE.",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "SMALLF35",
+    "description": "SMALL FOCUS OF PROSTATIC ADENOCARCINOMA, GLEASON SCORE 3+5=8 (GRADE GROUP 4), INVOLVING LESS THAN 5% OF ONE (1) CORE.",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "SMALLF53",
+    "description": "SMALL FOCUS OF PROSTATIC ADENOCARCINOMA, GLEASON SCORE 5+3=8 (GRADE GROUP 4), INVOLVING LESS THAN 5% OF ONE (1) CORE.",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "SMP4",
+    "description": "LESS THAN OR EQUAL TO 5% GLEASON PATTERN 4",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "10P4",
+    "description": "10% GLEASON PATTERN 4",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "20P4",
+    "description": "20% GLEASON PATTERN 4",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "30P4",
+    "description": "30% GLEASON PATTERN 4",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "40P4",
+    "description": "40% GLEASON PATTERN 4",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "50P4",
+    "description": "50% GLEASON PATTERN 4",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "60P4",
+    "description": "60% GLEASON PATTERN 4",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "70P4",
+    "description": "70% GLEASON PATTERN 4",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "80P4",
+    "description": "80% GLEASON PATTERN 4",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "90P4",
+    "description": "90% GLEASON PATTERN 4",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "CRIB",
+    "description": "THE PATTERN 4 HAS IN AREAS A CRIBRIFORM MORPHOLOGY.",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "NOCRIB",
+    "description": "THE PATTERN 4 IN THIS CASE LACKS CRIBRIFORM MORPHOLOGY.",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "CRIBPNI",
+    "description": "NOTE: TUMOR AROUND A NERVE MAY APPEAR ARTIFACTUALLY HIGHER GRADE.",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "PNICRIB",
+    "description": "***",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "GLOM4",
+    "description": "NOTE: WE CONSIDER GLOMERULOID STRUCTURES AS GLEASON PATTERN 4 BASED ON A RECENT STUDY AT OUR INSTITUTION.",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "NOPERC4",
+    "description": "THE FOCUS OF CANCER IS TOO SMALL TO ACCURATELY ASSIGN A PERCENT PATTERN 4.",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "345",
+    "description": "NOTE: IN CASES WITH PATTERNS 3, 4 AND 5 ON NEEDLE BIOPSY, THE GLEASON SCORE IS DERIVED BY ADDING THE MOST COMMON AND HIGHEST GRADE PATTERNS (AM J SURG PATHOL 29:1228-42, 2005).",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "ATROPHIC",
+    "description": "NOTE: THE TUMOR HAS ATROPHIC FEATURES (AM J SURG PATHOL 21: 289-295, 1997).",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "MUCFIB",
+    "description": "NOTE: MUCINOUS FIBROPLASIA MAY DISTORT GLANDS, MIMICKING A HIGHER GRADE PROSTATIC ADENOCARCINOMA.",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "PSEUDO",
+    "description": "NOTE: THIS TUMOR HAS FEATURES OF \"PSEUDOHYPERPLASTIC CARCINOMA\" (REFERENCE: AM J SURG PATHOL 22: 1239-1246, 1998).",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "FOAMY",
+    "description": "NOTE: THE TUMOR IN AREAS HAS THE APPEARANCE OF FOAMY GLAND CARCINOMA (AM J SURG PATHOL 1996; 20:419-426).",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "PANETHCA",
+    "description": "SMALL FOCUS OF PROSTATIC ADENOCARINOMA WITH PANETH CELL-LIKE NEUROENDOCRINE DIFFERENTIATION. SEE NOTE. NOTE: THE TUMOR SHOWS PANETH CELL-LIKE NEUROENDOCRINE DIFFERENTIATION. ALTHOUGH THESE TUMORS MAY RESEMBLE HIGH GRADE ADENOCARCINOMA OF THE PROSTATE, TUMORS WITH PANETH CELL-LIKE NEUROENDOCRINE DIFFERENTIATION HAVE A MORE INDOLENT BEHAVIOR COMPARABLE TO ADENOCARCINOMAS OF GLEASON SCORE 3+3=6 (GRADE GROUP 1). THIS IS NOT A SMALL CELL CARCINOMA. (AM J SURG PATHOL. 2006 AUG; 30(8):980-5)",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "NOSMALL",
+    "description": "NOTE: THERE IS NO EVIDENCE OF SMALL CELL CARCINOMA BASED ON THE TUMOR'S MORPHOLOGY. THE PRESENCE OF NEUROENDOCRINE DIFFERENTIATION ON THE IMMUNOHISTOCHEMICAL STAINS PROVIDED IS NOT SPECIFIC AND CAN BE SEEN IN USUAL PROSTATE ADENOCARCINOMA WITHOUT ANY PROGNOSTIC SIGNIFICANCE.",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "PNI",
+    "description": "PERINEURAL INVASION IDENTIFIED IN THIS CASE.",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "EPE",
+    "description": "EXTRAPROSTATIC EXTENSION",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "SKEL",
+    "description": "THE PRESENCE OF TUMOR IN SKELETAL MUSCLE, AS SEEN IN THIS CASE, DOES NOT NECESSARILY INDICATE EXTRAPROSTATIC EXTENSION.",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "LOWGRADE",
+    "description": "NOTE: THIS CASE CONSISTS OF SMALL GLANDS INFILTRATING BETWEEN LARGER BENIGN GLANDS WHICH IS A FEATURE OF INTERMEDIATE GRADE CANCER (GLEASON SCORE 5-6). LOW GRADE CANCER (GLEASON SCORE 2-4) IS VERY UNCOMMON ON NEEDLE BIOPSY AND CONSISTS OF A NON-INFILTRATIVE NODULE OF CLOSELY PACKED UNIFORM LARGER GLANDS WHICH OFTEN CONTAIN PALE CYTOPLASM. EVEN CASES ACCURATELY DIAGNOSED AS LOW-GRADE CANCER ON NEEDLE BIOPSY TYPICALLY HAVE HIGHER GRADE TUMOR IN THE CORRESPONDING PROSTATE GLAND WHEN EVALUATED AT RADICAL PROSTATECTOMY.",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "SMALLBX",
+    "description": "IN CASES SIMILAR TO THIS WITH 0.5 MM OF GLEASON SCORE LESS THAN OR EQUAL TO 6 CANCER ON ONE BIOPSY CORE, APPROXIMATELY 50% OF THE CORRESPONDING RADICAL PROSTATECTOMY SPECIMENS CONTAIN VERY SMALL (<0.1 CC) CANCER (J UROL 170: 370-372, 2003).",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "HGDFGC",
+    "description": "NOTE: The carcinoma has features of high-grade desmoplastic foamy gland carcinoma. (Ref: PMID 36399606)",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATE ACINAR ADENOCARCINOMA"
+  },
+  {
+    "code": "DCISP",
+    "description": "INTRADUCTAL CARCINOMA INVOLVING THE PROSTATE. SEE NOTE. NOTE: \"INTRADUCTAL CARCINOMA\" IS USED WHEN THERE IS AN INTRADUCTAL GLANDULAR PROLIFERATION, TYPICALLY HIGHLIGHTED WITH BASAL CELL STAINS, THAT IS ARCHITECTURALLY AND/OR CYTOLOGICALLY MUCH MORE ATYPICAL THAN HIGH GRADE PIN. THIS INCLUDES EITHER: 1) SOLID OR DENSE CRIBRIFORM PATTERNS OR; 2) LOOSE CRIBRIFORM OR MICROPAPILLARY PATTERNS WITH EITHER MARKED NUCLEAR ATYPIA (NUCLEAR SIZE 6 X NORMAL) OR COMEDONECROSIS. WHETHER THESE LESIONS REPRESENT CANCERIZATION OF DUCTS AND GLANDS BY INVASIVE CARCINOMA OR A DE NOVO LESION ARISING WITHIN THE DUCTS, FROM A PRACTICAL STANDPOINT, ALMOST ALL CASES WITH SIMILAR MORPHOLOGY HAVE BEEN ASSOCIATED WITH INFILTRATING HIGH GRADE AGGRESSIVE CANCER, AND DEFINITIVE TREATMENT IS RECOMMENDED [MOD PATHOL (DECEMBER). 19:1528-35, 2006.]",
+    "category": "PROSTATE",
+    "subcategory": "INTRADUCTAL CARCINOMA OF THE PROSTATE"
+  },
+  {
+    "code": "DCISPNN",
+    "description": "INTRADUCTAL CARCINOMA OF THE PROSTATE.",
+    "category": "PROSTATE",
+    "subcategory": "INTRADUCTAL CARCINOMA OF THE PROSTATE"
+  },
+  {
+    "code": "DCISNO4",
+    "description": "NOTE: INTRADUCTAL SPREAD IS MORE FREQUENTLY SEEN WITH GLEASON PATTERNS 4-5 CARCINOMA ALTHOUGH THESE ARE NOT PRESENT ON THE CURRENT TISSUE SAMPLES.",
+    "category": "PROSTATE",
+    "subcategory": "INTRADUCTAL CARCINOMA OF THE PROSTATE"
+  },
+  {
+    "code": "DUCT8",
+    "description": "PROSTATIC DUCT ADENOCARCINOMA. SEE NOTE. NOTE: THE BEHAVIOR OF THIS TUMOR IS ANALOGOUS TO ACINAR ADENOCARCINOMA GLEASON SCORE 4+4=8 (GRADE GROUP 4).",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATIC DUCTAL ADENOCARCINOMA"
+  },
+  {
+    "code": "PINDUCT",
+    "description": "PROSTATIC DUCTAL ADENOCARCINOMA RESEMBLING HIGH-GRADE PROSTATIC INTRAEPITHELIAL NEOPLASIA. SEE NOTE. NOTE: PIN-LI KE DUCTAL ADENOCARCINOMAS APPEAR TO BEHAVE LIKE ACINAR ADENOCARCINOMA, GLEASON SCORE 3+3=6 (GRADE GROUP 1). ON H&E-STAINED SECTIONS, THESE FOCI RESEMBLE HIGH-GRADE PROSTATIC INTRAEPITHELIAL NEOPLASIA. HOWEVER, IN AREAS, THE GLANDS ARE TOO CROWDED, AND TOO MANY OF THE ATYPICAL GLANDS ARE NEGATIVE FOR BASAL CELL MARKERS. AM. J. SURG. PATHOL. 32:1060-1067, 2008.",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATIC DUCTAL ADENOCARCINOMA"
+  },
+  {
+    "code": "BPTRT",
+    "description": "BENIGN PROSTATE TISSUE WITH RADIATION CHANGES.",
+    "category": "PROSTATE",
+    "subcategory": "RADIATED PROSTATE"
+  },
+  {
+    "code": "RTATYP",
+    "description": "PROSTATE TISSUE WITH SMALL FOCUS OF ATYPICAL GLANDS, SUSPICIOUS FOR ADENOCARCINOMA OF PROSTATE SHOWING RADIATION EFFECT.",
+    "category": "PROSTATE",
+    "subcategory": "RADIATED PROSTATE"
+  },
+  {
+    "code": "RTCA",
+    "description": "ADENOCARCINOMA OF PROSTATE SHOWING RADIATION EFFECT. SEE NOTE. NOTE: THE TUMOR IN THIS CASE SHOWS TREATMENT EFFECT IN THAT THERE ARE INDIVIDUAL CELLS WITH ABUNDANT VACUOLATED CYTOPLASM WHERE THE NUCLEI SHOW SMUDGED CHROMATIN AND ABSENT NUCLEOLI. CANCERS WHICH SHOW RADIATION THERAPY EFFECT HAVE IN SOME STUDIES BEEN ASSOCIATED WITH A BETTER PROGNOSIS THAN TUMORS WHICH APPEAR UNALTERED BY RADIATION (CANCER 1997; 79: 81-89).",
+    "category": "PROSTATE",
+    "subcategory": "RADIATED PROSTATE"
+  },
+  {
+    "code": "RTCANN",
+    "description": "ADENOCARCINOMA OF THE PROSTATE SHOWING TREATMENT EFFECT.",
+    "category": "PROSTATE",
+    "subcategory": "RADIATED PROSTATE"
+  },
+  {
+    "code": "RP",
+    "description": "PROSTATE, SEMINAL VESICLES, VASA DEFERENTIA AND PELVIC LYMPH NODES (RADICAL PROSTATECTOMY AND LYMPH NODE DISSECTION)",
+    "category": "PROSTATE",
+    "subcategory": "RADICAL PROSTATECTOMY"
+  },
+  {
+    "code": "RPNOLN",
+    "description": "PROSTATE, SEMINAL VESICLES, AND VASA DEFERENTIA (RADICAL PROSTATECTOMY)",
+    "category": "PROSTATE",
+    "subcategory": "RADICAL PROSTATECTOMY"
+  },
+  {
+    "code": "LG",
+    "description": "THE TUMOR INVOLVES PREDOMINANTLY THE LEFT SIDE OF THE GLAND.",
+    "category": "PROSTATE",
+    "subcategory": "RADICAL PROSTATECTOMY"
+  },
+  {
+    "code": "RG",
+    "description": "THE TUMOR INVOLVES PREDOMINANTLY THE RIGHT SIDE OF THE GLAND.",
+    "category": "PROSTATE",
+    "subcategory": "RADICAL PROSTATECTOMY"
+  },
+  {
+    "code": "BG",
+    "description": "THE TUMOR INVOLVES BOTH SIDES OF THE GLAND.",
+    "category": "PROSTATE",
+    "subcategory": "RADICAL PROSTATECTOMY"
+  },
+  {
+    "code": "PZ",
+    "description": "THE TUMOR PREDOMINANTLY INVOLVES THE PERIPHERAL ZONE.",
+    "category": "PROSTATE",
+    "subcategory": "RADICAL PROSTATECTOMY"
+  },
+  {
+    "code": "TZ",
+    "description": "THE TUMOR PREDOMINANTLY INVOLVES THE TRANSITION ZONE.",
+    "category": "PROSTATE",
+    "subcategory": "RADICAL PROSTATECTOMY"
+  },
+  {
+    "code": "BZ",
+    "description": "THE TUMOR SIGNIFICANTLY INVOLVES BOTH THE PERIPHERAL AND TRANSITION ZONES.",
+    "category": "PROSTATE",
+    "subcategory": "RADICAL PROSTATECTOMY"
+  },
+  {
+    "code": "AMBIG",
+    "description": "THE MARGIN IS POSITIVE WHERE WE CANNOT DETERMINE WHETHER IT IS AN AREA OF INTRAPROSTATIC INCISION OR EXTRAPROSTATIC EXTENSION DUE TO AMBIGUITIES OF THE HISTOLOGIC BOUNDARY OF THE PROSTATE IN THIS REGION",
+    "category": "PROSTATE",
+    "subcategory": "RADICAL PROSTATECTOMY"
+  },
+  {
+    "code": "FEPE",
+    "description": "FOCAL EXTRAPROSTATIC EXTENSION",
+    "category": "PROSTATE",
+    "subcategory": "RADICAL PROSTATECTOMY"
+  },
+  {
+    "code": "EEPE",
+    "description": "ESTABLISHED EXTRAPROSTATIC EXTENSION",
+    "category": "PROSTATE",
+    "subcategory": "RADICAL PROSTATECTOMY"
+  },
+  {
+    "code": "NEPI",
+    "description": "NO EXTRAPROSTATIC EXTENSION IDENTIFIED.",
+    "category": "PROSTATE",
+    "subcategory": "RADICAL PROSTATECTOMY"
+  },
+  {
+    "code": "SVM",
+    "description": "SEMINAL VESICLES, VASA DEFERENTIA AND ALL SURGICAL MARGINS ARE NEGATIVE FOR TUMOR.",
+    "category": "PROSTATE",
+    "subcategory": "RADICAL PROSTATECTOMY"
+  },
+  {
+    "code": "SVOM",
+    "description": "SEMINAL VESICLES AND OTHER SURGICAL MARGINS ARE NEGATIVE FOR TUMOR.",
+    "category": "PROSTATE",
+    "subcategory": "RADICAL PROSTATECTOMY"
+  },
+  {
+    "code": "RPNOCA",
+    "description": "NOTE: IN THE ERA OF PSA SCREENING, WE HAVE SEEN AN INCREASED NUMBER OF RADICAL PROSTATECTOMIES WITH MINUTE PROSTATE CANCERS THAT ARE DIFFICULT TO IDENTIFY. MORE RARELY, WE HAVE SEEN RADICAL PROSTATECTOMIES WITHOUT IDENTIFIABLE CANCER (2 OUT OF 1000). (AM J SURG PATHOL 1997; 21:174-8) WE HAVE DEMONSTRATED USING MOLECULAR SATELLITE MARKER ANALYSIS THAT IN ALMOST ALL CASES OF \"VANISHING CANCER\" IN RADICAL PROSTATECTOMY SPECIMENS IT REFLECTS A CHANCE SAMPLING OF A MINUTE CANCER AND NOT A SWITCH IN SPECIMENS (AM J SURG PATHOL 29:467-473,2005).",
+    "category": "PROSTATE",
+    "subcategory": "RADICAL PROSTATECTOMY"
+  },
+  {
+    "code": "STUMP",
+    "description": "PROSTATIC STROMAL TUMOR OF UNCERTAIN MALIGNANT POTENTIAL. SEE NOTE. NOTE: THIS LESION HAS FEATURES OF A PROSTATIC STROMAL TUMOR OF UNCERTAIN MALIGNANT POTENTIAL (STUMP). IN SOME CASES, STUMPS MAY REPRESENT A FOCAL INCIDENTAL LESION OF LITTLE CLINICAL SIGNIFICANCE. HOWEVER, STUMPS MAY ALSO BE EXTENSIVE TUMORS THAT CAN RAPIDLY RECUR LEADING TO URINARY OBSTRUCTION. THERE ARE ALSO RARE EXAMPLES OF DEDIFFERENTIATION OF STUMPS INTO HIGH GRADE STROMAL SARCOMA. ALSO ONE CAN HAVE STUMP ON TUR OR BIOPSY WHERE THERE IS UNSAMPLED SARCOMA IN THE PROSTATE. TREATMENT OPTIONS INCLUDE: 1) ADDITIONAL SAMPLING IN AN ATTEMPT TO IDENTIFY THE EXTENT OF THE LESION AND TO RULE OUT A HIGHER GRADE COMPONENT; 2) CLOSE CLINICAL FOLLOW-UP, ESPECIALLY IN OLDER MEN WHERE THE LESION IS FOCALLY PRESENT AS IN THIS CASE AND THE LESION IS NONPALPABLE; AND 3) RADICAL PROSTATECTOMY, ESPECIALLY IN YOUNGER MEN WHERE THERE IS A PALPABLE LESION OR A LESION IS SEEN ON IMAGING AND THE LESION IS MORE EXTENSIVE. HERAWI M, EPSTEIN JI. SPECIALIZED STROMAL TUMORS OF THE PROSTATE: A CLINICOPATHOLOGIC STUDY OF 50 CASES.AM J SURG PATHOL. 2006 JUN;30(6):694-704.",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATIC STROMAL LESIONS"
+  },
+  {
+    "code": "STUMPNN",
+    "description": "PROSTATIC STROMAL TUMOR OF UNCERTAIN MALIGNANT POTENTIAL.",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATIC STROMAL LESIONS"
+  },
+  {
+    "code": "NOSTUMP",
+    "description": "STROMAL NODULAR PREDOMINANT BENIGN PROSTATIC HYPERPLASIA. SEE NOTE. NOTE: THIS LESION LACKS ANY CELLULAR ATYPIA AND HIS THICK WALLED SMALL VESSELS SEEN IN CROSS SECTION ALONG WITH A NODULAR MORPHOLOGY AT LOW POWER CONSISTENT WITH STROMAL NODULAR BENIGN PROSTATIC HYPERPLASIA. IMMUNOHISTOCHEMICAL STAINS ARE NOT HELPFUL IN THE DIFFERENTIAL BETWEEN STROMAL TUMOR OF UNCERTAIN MALIGNANT POTENTIAL (STUMP) AND BENIGN PROSTATIC HYPERPLASIA AS THEY HAVE IDENTICAL IMMUNOEXPRESSION.",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATIC STROMAL LESIONS"
+  },
+  {
+    "code": "PRGIST",
+    "description": "GIST MAY BE SEEN ON \"PROSTATE\" NEEDLE BIOPSY SPECIMENS REPRESENTING EITHER SAMPLING OF GISTS CONFINED TO THE RECTUM OR LESS COMMONLY OF MALIGNANT RECTAL GISTS EXTENDING INTO THE PROSTATE. EVEN MORE EXCEPTIONALLY, GISTS MAY ARISE FROM SOFT TISSUE BETWEEN THE PROSTATE AND THE RECTUM. LARGE EXOPHYTIC RECTAL GISTS MAY COMPRESS THE ADJACENT PROSTATE AND APPEAR ON IMAGING STUDIES AS PRIMARY PROSTATIC MASSES. ONE SHOULD CONSIDER PERFORMING IMMUNOHISTOCHEMISTRY FOR CD117 (C-KIT) TO EXCLUDE A GIST BEFORE DIAGNOSING A SFT, SOME VARIANTS OF SPECIALIZED PROSTATIC STROMAL TUMORS, CELLULAR SMOOTH MUSCLE TUMOR, OR SCHWANNOMA ON PROSTATE NEEDLE BIOPSY. GASTROINTESTINAL STROMAL TUMORS (GIST) ON PROSTATE NEEDLE BIOPSY: A CLINICOPATHOLOGIC STUDY OF 8 CASES. HERAWI M, MONTGOMERY EA, EPSTEIN JI. AM J SURG PATHOL 30:1389-1395, 2006.",
+    "category": "PROSTATE",
+    "subcategory": "PROSTATIC STROMAL LESIONS"
+  },
+  {
+    "code": "BUT",
+    "description": "BENIGN UROTHELIUM AND SUBMUCOSA.",
+    "category": "BLADDER",
+    "subcategory": "BENIGN UROTHELIUM"
+  },
+  {
+    "code": "CCCG",
+    "description": "CYSTITIS CYSTICA ET GLANDULARIS.",
+    "category": "BLADDER",
+    "subcategory": "BENIGN UROTHELIUM"
+  },
+  {
+    "code": "VBN",
+    "description": "VON BRUNN NESTS.",
+    "category": "BLADDER",
+    "subcategory": "BENIGN UROTHELIUM"
+  },
+  {
+    "code": "POLYPCYS",
+    "description": "BENIGN POLYPOID CYSTITIS.",
+    "category": "BLADDER",
+    "subcategory": "BENIGN UROTHELIUM"
+  },
+  {
+    "code": "NUDE",
+    "description": "DENUDED UROTHELIAL MUCOSA.",
+    "category": "BLADDER",
+    "subcategory": "DENUDED UROTHELIUM"
+  },
+  {
+    "code": "DENUDE",
+    "description": "DENUDATION MAY SOMETIMES REFLECT CASES OF CIS WHERE THE NEOPLASTIC CELLS HAVE SHED AS A RESULT OF DISCOHESION. ADDITIONAL TISSUE AND/OR CYTOLOGY SAMPLING MAY BE HELPFUL IF CLINICALLY INDICATED.",
+    "category": "BLADDER",
+    "subcategory": "DENUDED UROTHELIUM"
+  },
+  {
+    "code": "PAPNUD",
+    "description": "PAPILLARY UROTHELIAL NEOPLASM WITH MARKED DENUDATION. SEE NOTE. NOTE: DUE TO EXTENSIVE DENUDATION, A GRADE CAN NOT BE ASSIGNED. CORRELATION WITH URINE CYTOLOGY AND ADDITIONAL SAMPLING SHOULD BE CONSIDERED. MOST OF THESE LESIONS REPRESENT NON-INVASIVE HIGH GRADE PAPILLARY UROTHELIAL CARCINOMA, ALTHOUGH UNCOMMONLY LOW GRADE LESIONS CAN SHOW EXTENSIVE DENUDATION. (AJSP 31;298-303, 2007).",
+    "category": "BLADDER",
+    "subcategory": "DENUDED UROTHELIUM"
+  },
+  {
+    "code": "NOCIS",
+    "description": "NOTE: ALTHOUGH THERE IS SLIGHT UROTHELIAL ATYPIA, WE DO NOT DIAGNOSE MILD DYSPLASIA AS IT IS SUBJECTIVE, NON-REPRODUCIBLE AND LACKS CLINICAL SIGNIFICANCE.",
+    "category": "BLADDER",
+    "subcategory": "FLAT UROTHELIAL NEOPLASM"
+  },
+  {
+    "code": "DYSNN",
+    "description": "FOCAL UROTHELIAL DYSPLASIA.",
+    "category": "BLADDER",
+    "subcategory": "FLAT UROTHELIAL NEOPLASM"
+  },
+  {
+    "code": "TCCDYS",
+    "description": "UROTHELIUM WITH DYSPLASIA. SEE NOTE. NOTE: DYSPLASTIC LESIONS ARE FELT TO BE PRENEOPLASTIC, YET FALLING SHORT OF THE DIAGNOSTIC THRESHOLD FOR CIS. THE NATURAL HISTORY OF DYSPLASIA IS POORLY UNDERSTOOD, ALTHOUGH THERE IS EVIDENCE THAT DYSPLASIA IS A PRECURSOR LESION OF INVASIVE CARCINOMA IN AT LEAST SOME CASES.",
+    "category": "BLADDER",
+    "subcategory": "FLAT UROTHELIAL NEOPLASM"
+  },
+  {
+    "code": "BIGBUT",
+    "description": "HYPERPLASTIC UROTHELIUM WITH DYSPLASIA. SEE NOTE. NOTE: THESE FINDINGS MAY BE A PRECURSOR LESION TO NON-INVASIVE LOW GRADE PAPILLARY UROTHELIAL CARCINOMA AND IN SOME CASES MAY BE SEEN NEXT TO NON-INVASIVE LOW GRADE PAPILLARY UROTHELIAL CARCINOMA.",
+    "category": "BLADDER",
+    "subcategory": "FLAT UROTHELIAL NEOPLASM"
+  },
+  {
+    "code": "NOCISDYS",
+    "description": "UROTHELIAL ATYPIA. SEE NOTE. NOTE: THE DIFFERENTIAL DIAGNOSIS IS BETWEEN IN SITU UROTHELIAL CARCINOMA (CIS) AND UROTHELIAL DYSPLASIA, A PRENEOPLASTIC LESION THAT FALLS SHORT OF THE DIAGNOSTIC THRESHOLD FOR CIS.",
+    "category": "BLADDER",
+    "subcategory": "FLAT UROTHELIAL NEOPLASM"
+  },
+  {
+    "code": "NOCISRAD",
+    "description": "UROTHELIAL ATYPIA. SEE NOTE. NOTE: WHILE THE ATYPIA IS CONCERNING FOR UROTHELIAL CARCINOMA IN SITU (CIS), REACTIVE EPITHELIAL CHANGES DUE TO PRIOR RADIOTHERAPY CANNOT BE EXCLUDED WITH CERTAINTY. CLINICAL CORRELATION IS RECOMMENDED.",
+    "category": "BLADDER",
+    "subcategory": "FLAT UROTHELIAL NEOPLASM"
+  },
+  {
+    "code": "NOCISREC",
+    "description": "UROTHELIAL ATYPIA. SEE NOTE. NOTE: It is difficult to distinguish reactive atypia from neoplastic atypia (dysplasia/CIS). Additional material, close followup, or clinical correlation may help resolve the diagnosis.",
+    "category": "BLADDER",
+    "subcategory": "FLAT UROTHELIAL NEOPLASM"
+  },
+  {
+    "code": "CISSUSP",
+    "description": "ATYPICAL UROTHELIAL CELLS SUSPICIOUS FOR BUT NOT DIAGNOSTIC OF IN SITU UROTHELIAL CARCINOMA (CIS).",
+    "category": "BLADDER",
+    "subcategory": "FLAT UROTHELIAL NEOPLASM"
+  },
+  {
+    "code": "FLATCIS",
+    "description": "IN SITU UROTHELIAL CARCINOMA (CIS).",
+    "category": "BLADDER",
+    "subcategory": "FLAT UROTHELIAL NEOPLASM"
+  },
+  {
+    "code": "INTCC",
+    "description": "INFILTRATING HIGH GRADE UROTHELIAL CARCINOMA.",
+    "category": "BLADDER",
+    "subcategory": "FLAT UROTHELIAL NEOPLASM"
+  },
+  {
+    "code": "ARTPAP",
+    "description": "NOTE: This may represent tangential sectioning of benign urothelium and underlying stroma. However, a low grade noninvasive papillary urothelial neoplasm cannot be excluded with certainty.",
+    "category": "BLADDER",
+    "subcategory": "PAPILLARY UROTHELIAL NEOPLASM"
+  },
+  {
+    "code": "PAPHYP",
+    "description": "PAPILLARY UROTHELIAL HYPERPLASIA. SEE NOTE. NOTE: PAPILLARY UROTHELIAL HYPERPLASIA IS OFTEN A PRECURSOR LESION TO LOW GRADE PAPILLARY UROTHELIAL NEOPLASMS.",
+    "category": "BLADDER",
+    "subcategory": "PAPILLARY UROTHELIAL NEOPLASM"
+  },
+  {
+    "code": "TCCLMP",
+    "description": "PAPILLARY UROTHELIAL NEOPLASM OF LOW MALIGNANT POTENTIAL. SEE NOTE. NOTE: THIS LESION IS CHARACTERIZED BY UNIFORMLY ENLARGED UROTHELIUM, WHICH IS THICKER THAN NORMAL UROTHELIUM. IN CONTRAST, UROTHELIAL PAPILLOMAS ARE PAPILLARY STRUCTURES LINED BY UROTHELIUM INDISTINGUISHABLE FROM NORMAL. THIS LESION DIFFERS FROM LOW GRADE PAPILLARY UROTHELIAL CARCINOMA IN THAT THE LATTER SHOWS A GREATER DEGREE OF VARIATION IN CELL SIZE, NUCLEAR HYPERCHROMASIA, AND SOME MITOTIC FIGURES. UROTHELIAL PAPILLARY NEOPLASMS OF LOW MALIGNANT POTENTIAL ARE INCAPABLE OF DEMONSTRATING INVASION. HOWEVER, FOLLOW-UP IS WARRANTED AS THESE PATIENTS MAY DEVELOP NEW TUMORS OF HIGHER GRADE. THIS TERMINOLOGY FOR PAPILLARY UROTHELIAL LESIONS WAS ADOPTED BY THE INTERNATIONAL SOCIETY OF UROLOGICAL PATHOLOGY CONSENSUS COMMITTEE (AM J SURG PATHOL 22:1435-1448, 1998).",
+    "category": "BLADDER",
+    "subcategory": "PAPILLARY UROTHELIAL NEOPLASM"
+  },
+  {
+    "code": "PUNLMP",
+    "description": "PAPILLARY UROTHELIAL NEOPLASM OF LOW MALIGNANT POTENTIAL.",
+    "category": "BLADDER",
+    "subcategory": "PAPILLARY UROTHELIAL NEOPLASM"
+  },
+  {
+    "code": "LGTCC",
+    "description": "NON-INVASIVE LOW GRADE PAPILLARY UROTHELIAL CARCINOMA.",
+    "category": "BLADDER",
+    "subcategory": "PAPILLARY UROTHELIAL NEOPLASM"
+  },
+  {
+    "code": "HGTCC",
+    "description": "NON-INVASIVE HIGH GRADE PAPILLARY UROTHELIAL CARCINOMA.",
+    "category": "BLADDER",
+    "subcategory": "PAPILLARY UROTHELIAL NEOPLASM"
+  },
+  {
+    "code": "LGHGTCC",
+    "description": "NON-INVASIVE LOW GRADE PAPILLARY UROTHELIAL CARCINOMA WITH FOCAL (<5%) NON-INVASIVE HIGH GRADE PAPILLARY UROTHELIAL CARCINOMA. SEE NOTE. NOTE: THE SIGNIFICANCE OF A VERY MINOR COMPONENT OF HIGH GRADE TUMOR IN AN OTHERWISE LOWER GRADE LESION IS OF UNKNOWN PROGNOSTIC SIGNIFICANCE, ALTHOUGH RECENT STUDIES SUGGEST THEY BEHAVE CLOSER TO LOW GRADE TUMORS. (HUM PATHOL. 2016 JAN;47:20-5.)",
+    "category": "BLADDER",
+    "subcategory": "PAPILLARY UROTHELIAL NEOPLASM"
+  },
+  {
+    "code": "BORDERCA",
+    "description": "NON-INVASIVE PAPILLARY UROTHELIAL CARCINOMA, BORDERLINE BETWEEN LOW GRADE AND HIGH GRADE.",
+    "category": "BLADDER",
+    "subcategory": "PAPILLARY UROTHELIAL NEOPLASM"
+  },
+  {
+    "code": "HGSUSP",
+    "description": "HIGH GRADE PAPILLARY UROTHELIAL CARCINOMA, SUSPICIOUS FOR SUPERFICIAL LAMINA PROPRIA INVASION.",
+    "category": "BLADDER",
+    "subcategory": "PAPILLARY UROTHELIAL NEOPLASM"
+  },
+  {
+    "code": "INVPAP",
+    "description": "INVASIVE HIGH GRADE PAPILLARY UROTHELIAL CARCINOMA.",
+    "category": "BLADDER",
+    "subcategory": "PAPILLARY UROTHELIAL NEOPLASM"
+  },
+  {
+    "code": "PUTIP",
+    "description": "Polypoid urothelial tumor with inverted growth pattern (PUTIP). See note. Note: PUTIP is a polypoid, plaque-like lesion with features of the following: (1) inverted papillary urothelial neoplasm of low malignant potential, lacking an exophytic papillary component; (2) florid von Brunn nest proliferation within and radiating outward from the polypoid lesion; and (3) in some cases, an inverted papilloma with densely hyalinized collagenous stroma. Given that PUTIP clinically forms a tumor and is typically treated by nephroureterectomy, it is best regarded as a unique benign urothelial neoplasm that exclusively occurs in the renal pelvis/proximal ureter. (Human Pathology; 2017 Jan;59:26-33.)",
+    "category": "BLADDER",
+    "subcategory": "PAPILLARY UROTHELIAL NEOPLASM"
+  },
+  {
+    "code": "NOLAM",
+    "description": "THE LEVEL OF LAMINA PROPRIA INVASION CANNOT BE DETERMINED DUE TO TANGENTIAL SECTIONING.",
+    "category": "BLADDER",
+    "subcategory": "DEGREE OF INVASION"
+  },
+  {
+    "code": "INLAM",
+    "description": "THE CARCINOMA INVADES LAMINA PROPRIA.",
+    "category": "BLADDER",
+    "subcategory": "DEGREE OF INVASION"
+  },
+  {
+    "code": "LPFOC",
+    "description": "THERE IS A SINGLE ≤ 0.5 MM (≤ 40X HPF) FOCUS OF TUMOR INVADING THE LAMINA PROPRIA [EUROPEAN UROLOGY 61:378-384, 2012]",
+    "category": "BLADDER",
+    "subcategory": "DEGREE OF INVASION"
+  },
+  {
+    "code": "LPNONFOC",
+    "description": "TUMOR INVADES THE LAMINA PROPRIA WITH EITHER A SINGLE > 5 MM (> 40X HPF) OR MULTIPLE FOCI OF INVASIVE TUMOR [EUROPEAN UROLOGY 61:378-384, 2012]",
+    "category": "BLADDER",
+    "subcategory": "DEGREE OF INVASION"
+  },
+  {
+    "code": "INLAMFOC",
+    "description": "THERE IS FOCAL LAMINA PROPRIA INVASION.",
+    "category": "BLADDER",
+    "subcategory": "DEGREE OF INVASION"
+  },
+  {
+    "code": "INLAMBIG",
+    "description": "THERE IS NON FOCAL LAMINA PROPRIA INVASION.",
+    "category": "BLADDER",
+    "subcategory": "DEGREE OF INVASION"
+  },
+  {
+    "code": "INLAM1",
+    "description": "THE CARCINOMA INVADES LAMINA PROPRIA AT A LEVEL ABOVE THE MUSCULARIS MUCOSA.",
+    "category": "BLADDER",
+    "subcategory": "DEGREE OF INVASION"
+  },
+  {
+    "code": "INLAM2",
+    "description": "THE CARCINOMA INVADES LAMINA PROPRIA AT A LEVEL BELOW THE MUSCULARIS MUCOSA.",
+    "category": "BLADDER",
+    "subcategory": "DEGREE OF INVASION"
+  },
+  {
+    "code": "MUS",
+    "description": "MUSCULARIS PROPRIA IS PRESENT.",
+    "category": "BLADDER",
+    "subcategory": "DEGREE OF INVASION"
+  },
+  {
+    "code": "NOMUS",
+    "description": "MUSCULARIS PROPRIA (DETRUSOR MUSCLE) IS NOT PRESENT FOR EVALUATION.",
+    "category": "BLADDER",
+    "subcategory": "DEGREE OF INVASION"
+  },
+  {
+    "code": "MUSOK",
+    "description": "MUSCULARIS PROPRIA (DETRUSOR MUSCLE) IS PRESENT AND NOT INVOLVED.",
+    "category": "BLADDER",
+    "subcategory": "DEGREE OF INVASION"
+  },
+  {
+    "code": "SEPMUSOK",
+    "description": "SEPARATE FRAGMENT OF BENIGN MUSCULARIS PROPRIA (DETRUSOR MUSCLE) IS PRESENT IN A CHIP NOT INVOLVED BY INVASIVE TUMOR.",
+    "category": "BLADDER",
+    "subcategory": "DEGREE OF INVASION"
+  },
+  {
+    "code": "QMUS",
+    "description": "NOTE: THERE IS EXTENSIVE INVASIVE CARCINOMA FOCALLY INVOLVING THIN MUSCLE BUNDLES. IT IS DIFFICULT TO DISTINGUISH WHETHER THESE MUSCLE BUNDLES REPRESENT MUSCULARIS PROPRIA (DETRUSOR MUSCLE) THAT HAS BEEN PARTIALLY DESTROYED BY THE INVASIVE CANCER OR MUSCULARIS MUCOSAE (LAMINA PROPRIA). ADDITIONAL TISSUE SAMPLING IS RECOMMENDED.",
+    "category": "BLADDER",
+    "subcategory": "DEGREE OF INVASION"
+  },
+  {
+    "code": "INMUS",
+    "description": "THE CARCINOMA INVADES MUSCULARIS PROPRIA (DETRUSOR MUSCLE).",
+    "category": "BLADDER",
+    "subcategory": "DEGREE OF INVASION"
+  },
+  {
+    "code": "BIUP",
+    "description": "BENIGN INVERTED UROTHELIAL PAPILLOMA",
+    "category": "BLADDER",
+    "subcategory": "OTHER BLADDER LESIONS"
+  },
+  {
+    "code": "VBNNEST",
+    "description": "ATYPICAL UROTHELIAL PROLIFERATION. SEE NOTE. NOTE: IT IS DIFFICULT TO DISTINGUISH BETWEEN FLORID PROLIFERATION OF VON BRUNN NESTS AND NESTED VARIANT OF UROTHELIAL CARCINOMA. ADDITIONAL TISSUE SAMPLING IS RECOMMENDED IF CLINICALLY INDICATED.",
+    "category": "BLADDER",
+    "subcategory": "OTHER BLADDER LESIONS"
+  },
+  {
+    "code": "VBNIP",
+    "description": "POLYPOID UROTHELIAL PROLIFERATION WITH INVERTED GROWTH PATTERN. SEE NOTE. NOTE: THE LESION CONSISTS OF ROUNDED NESTS WITH BLAND CYTOLOGY GROWING AS A POLYPOID MASS INTO THE URETER. THE DIFFERENTIAL DIAGNOSIS IS BETWEEN A PAPILLARY UROTHELIAL NEOPLASM OF LOW MALIGNANT POTENTIAL (PUNLMP) WITH AN ENTIRELY INVERTED GROWTH PATTERN VERSUS INVERTED UROTHELIAL PAPILLOMA VERSUS A FLORID TUMOR-LIKE PROLIFERATION OF VON BRUNN NESTS. THE LESION LACKS AN EXOPHYTIC PAPILLARY COMPONENT TYPICALLY SEEN IN PUNLMP. THE LESION ALSO DOES NOT HAVE THE CHARACTERISTIC THIN ANASTOMOSING CORDS OF INVERTED PAPILLOMA. WE HAVE SEEN MULTIPLE IDENTICAL LESIONS IN THE RENAL PELVIS AND PROXIMAL URETER WHERE I FAVOR THAT THIS IS AN UNUSUAL TUMOR-LIKE PROLIFERATION OF VON BRUNN NESTS.",
+    "category": "BLADDER",
+    "subcategory": "OTHER BLADDER LESIONS"
+  },
+  {
+    "code": "POLYPCYS",
+    "description": "BENIGN POLYPOID CYSTITIS",
+    "category": "BLADDER",
+    "subcategory": "OTHER BLADDER LESIONS"
+  },
+  {
+    "code": "EOSCYS",
+    "description": "NOTE: RARELY NUMEROUS EOSINOPHILS MAY BE SEEN IN THE BLADDER AS PART OF A SYSTEMIC ALLERGIC REACTION. MORE COMMONLY IT IS MERELY A COMPONENT OF REACTIVE SUBACUTE INFLAMMATION.",
+    "category": "BLADDER",
+    "subcategory": "OTHER BLADDER LESIONS"
+  },
+  {
+    "code": "INTCYS",
+    "description": "NOTE: EXCEPT IN THE RARE SETTING OF CLASSIC INTERSTITIAL CYSTITIS WITH HUNNER'S ULCERS, THE HISTOLOGIC FINDINGS OF INTERSTITIAL CYSTITIS ARE NONSPECIFIC. QUANTIFYING MAST CELLS WITH MAST CELL STAINS ARE ALSO NOT DIAGNOSTIC, AS THERE ARE CONFLICTING STUDIES IN THE LITERATURE AS TO ITS SPECIFICITY. FURTHERMORE, THE RESULTS OF MAST CELL COUNTS VARY DEPENDING ON THE TYPE OF STAIN USED, THE STAINING TECHNIQUE USED WITH A GIVEN STAIN, AND WHERE (MUCOSA, SUBMUCOSA, MUSCULARIS PROPRIA) THE MAST CELLS ARE COUNTED. THE PRIMARY ROLE OF BIOPSY IN THIS SETTING IS TO RULE OUT CIS, WHICH CAN CLINICALLY MIMICK INTERSTITIAL CYSTITIS. \\PCUH: PSEUDOCARCINOMATOUS UROTHELIAL HYPERPLASIA. SEE NOTE. NOTE: PSEUDOCARCINOMATOUS UROTHELIAL HYPERPLASIA IS IDENTIFIED BY SMALL, INFILTRATING NESTS OF UROTHELIUM IN THE LAMINA PROPRIA WITH ABUNDANT STROMAL FIBRIN, RECENT HEMORRHAGE AND HEMOSIDERIN DEPOSITION. IT IS CONSIDERED A REACTIVE PROLIFERATION RESULTING FROM RADIATION, CHEMOTHERAPY OR ISCHEMIA. (KRYVENKO ON, EPSTEIN JI. PSEUDOCARCINOMATOUS UROTHELIAL HYPERPLASIA OF THE BLADDER: CLINICAL FINDINGS AND FOLLOWUP OF 70 PATIENTS. J UROL. 2013 JUN;189(6):2083-6.)",
+    "category": "BLADDER",
+    "subcategory": "OTHER BLADDER LESIONS"
+  },
+  {
+    "code": "LCUC",
+    "description": "NOTE: WE HAVE CLASSIFIED LARGE-CELL UNDIFFERENTIATED CARCINOMAS OF THE URINARY TRACT (LCUC) FOR TUMORS COMPOSED OF SHEETS OF UNDIFFERENTIATED CELLS THAT DOES NOT FIT INTO UROTHELIAL, SQUAMOUS, ADENOCARCINOMA OR ANY OTHER RECOGNIZED CATEGORY OF BLADDER CARCINOMA. IF PRESENT IN A METASTATIC SITE, THE HISTOLOGY WOULD NOT SUGGEST A UROTHELIAL PRIMARY. THESE TUMORS HAVE TYPICALLY BEEN CONSIDERED BY OTHERS AS POORLY DIFFERENTIATED UROTHELIAL CARCINOMAS, AS IT IS THE MOST COMMON CARCINOMA IN THE URINARY BLADDER. LCUC ARE AGGRESSIVE TUMORS WITH FREQUENT LYMPHOVASCULAR INVASION AND EXTRA-VESICLE EXTENSION. MOST PATIENTS PRESENT WITH HIGH STAGE DISEASE AND HAVE A POOR PROGNOSIS EVEN WITH AGGRESSIVE SURGERY, RADIATION, OR CHEMOTHERAPY. THE OUTCOME FOR THESE PATIENTS IS GENERALLY WORSE THAN COMPARABLY STAGED AND TREATED CONVENTIONAL HIGH-GRADE UROTHELIAL CARCINOMA.",
+    "category": "BLADDER",
+    "subcategory": "OTHER BLADDER LESIONS"
+  },
+  {
+    "code": "LOOSE",
+    "description": "NOTE: THERE IS A GROUP OF UROTHELIAL CARCINOMAS WITH THE UNIFYING FEATURE BEING INFILTRATING, LOOSELY COHESIVE RELATIVELY BLAND CELLS. THE CYTOPLASM VARIABLY HAS RHABDOID, PLASMACYTOID OR SIGNET-RING CELL FEATURES. THESE TUMORS OFTEN RESEMBLE INFILTRATING LOBULAR CANCER OF THE BREAST.",
+    "category": "BLADDER",
+    "subcategory": "OTHER BLADDER LESIONS"
+  },
+  {
+    "code": "COLBLAD",
+    "description": "INFILTRATING ADENOCARCINOMA. SEE NOTE: NOTE: THE DIFFERENTIAL DIAGNOSIS INCLUDES PRIMARY ADENOCARCINOMA OF THE BLADDER VERSUS SPREAD FROM THE GASTROINTESTINAL TRACT. THE DISTINCTION CANNOT BE MADE MORPHOLOGICALLY OR WITH SPECIAL STAINS. CLINICAL CORRELATION IS RECOMMENDED.",
+    "category": "BLADDER",
+    "subcategory": "OTHER BLADDER LESIONS"
+  },
+  {
+    "code": "IMT",
+    "description": "INFLAMMATORY MYOFIBROBLASTIC TUMOR (IMT). SEE NOTE. NOTE: THIS TUMOR HAS ALL THE FEATURES OF AN IMT. TYPICALLY THESE TUMORS ONCE RESECTED, EVEN INCOMPLETELY, TEND TO REGRESS OR STAY STABLE. HOWEVER, ON OCCASION THESE TUMORS MAY RECUR, CAUSING LOCAL MORBIDITY AND POTENTIALLY EVEN NECESSITATING RADICAL SURGERY. CLOSE FOLLOW-UP IS RECOMMENDED. (AM J SURG PATHOL (DECEMBER) 30: 1502-12, 2006.)",
+    "category": "BLADDER",
+    "subcategory": "OTHER BLADDER LESIONS"
+  },
+  {
+    "code": "NOSDHPGL",
+    "description": "SDHB IMMUNOSTAIN SHOWS LOSS OF EXPRESSION CONSISTENT WITH AN SDH-DEFICIENT PARAGANGLIOMA. A MUTATION IN ANY ONE OF THE SDH GENES LEADS TO DESTABILIZATION OF THE SDH PROTEIN COMPLEX AND LACK OF EXPRESSION OF SDHB BY IMMUNOHISTOCHEMISTRY. SDH-DEFICIENT PARAGANGLIOMAS MAY BE HEREDITARY OR SYNDROMIC, AND GENETIC COUNSELING SHOULD BE CONSIDERED. SOME SDH-DEFICIENT PARAGANGLIOMAS ARE ASSOCIATED WITH MORE AGGRESSIVE CLINICAL BEHAVIOR. (AM J SURG PATHOL. 2013 OCT;37(10):1612-8; ARCH PATHOL LAB MED. 2017 MAY;141(5):671-677)",
+    "category": "BLADDER",
+    "subcategory": "OTHER BLADDER LESIONS"
+  },
+  {
+    "code": "PGLSDHB",
+    "description": "Loss of expression of SDHB is consistent with SDH-deficient paraganglioma, which can be seen secondary to deficiency of any of the SDH subunits. This could be secondary to an inheritable syndrome and genetic counseling is recommended.",
+    "category": "BLADDER",
+    "subcategory": "OTHER BLADDER LESIONS"
+  },
+  {
+    "code": "RCCLMP",
+    "description": "MULTICYSTIC RENAL EPITHELIAL NEOPLASM OF LOW MALIGNANT POTENTIAL. SEE NOTE. NOTE: THIS LESION WAS PREVIOUSLY REFERRED TO AS MULTICYSTIC RENAL CELL CARCINOMA. LESIONS WITH THIS MORPHOLOGY HAVE NOT BEEN SHOWN TO BE ASSOCIATED WITH METASTATIC BEHAVIOR. NONETHELESS, FOLLOW-UP IS WARRANTED. (AJCP 125:217-22, 2006).",
+    "category": "KIDNEY",
+    "subcategory": ""
+  },
+  {
+    "code": "PAPNEED",
+    "description": "PAPILLARY RENAL CELL NEOPLASM. SEE NOTE. NOTE: In the new WHO 2016, papillary adenomas are unencapsulated tumors with papillary or tubular architecture of low ISUP/WHO grade and 1.5 cm in diameter or smaller. A diagnosis of papillary adenoma on needle biopsy cannot be made with certainty as visualization of any capsule and grade heterogeneity issues may not be appreciated.",
+    "category": "KIDNEY",
+    "subcategory": ""
+  },
+  {
+    "code": "CLPAPRCC",
+    "description": "CLEAR CELL PAPILLARY RENAL CELL CARCINOMA. SEE NOTE. NOTE: THIS IS A DISTINCT ENTITY SEPARATE FROM CLEAR CELL RCC AND SEPARATE FROM PAPILLARY RCC. ALTHOUGH TO DATE, ONCE RESECTED, NONE OF THESE LESIONS HAVE METASTASIZED, LONGER FOLLOW-UP WITH A LARGER NUMBER OF CASES IS NEEDED BEFORE ITS BIOLOGIC BEHAVIOR CAN BE DEFINITIVELY DETERMINED (AM J SURG PATHOL 2008;32: 1239-45).",
+    "category": "KIDNEY",
+    "subcategory": ""
+  },
+  {
+    "code": "CLPAPBX",
+    "description": "Low-grade renal epithelial neoplasm with clear cells, favor clear cell papillary renal cell tumor. See note. NOTE: Immunostains performed on *** demonstrate lesional cells are positive for CK7 and CA9. This lesion has features suggestive of clear cell papillary renal cell tumor (previously known as clear cell papillary renal cell carcinoma), and if this biopsy is representative of the entire lesion, it would be consistent with that diagnosis. However, clear cell renal cell carcinoma can uncommonly have areas resembling clear cell papillary renal cell tumor and cannot be completely excluded. Clear cell papillary renal cell tumor is a distinct entity separate from clear cell renal cell carcinoma and separate from papillary renal cell carcinoma, and was formerly known as clear cell papillary renal cell carcinoma. To date, once resected, none of these lesions has metastasized (Am J Surg Pathol 2008;32:1239-45). \\SDHB: RENAL CELL CARCINOMA ASSOCIATED WITH SUCCINATE DEHYDROGENASE B MUTATION. SEE NOTE. NOTE: AN IMMUNOHISTOCHEMICAL STAIN FOR SDHB (SUCCINATE DEHYDROGENASE B) PERFORMED AT JHH WAS PERFORMED ON THE TUMOR WHICH SHOWS A LOSS OF STAINING. THIS FINDING ALONG WITH THE MORPHOLOGIC FINDINGS CONSISTING OF SOLID NESTS OF ONCOCYTIC CELLS WITH PROMINENT VACUOLES ARE CONSISTENT WITH THE ABOVE DIAGNOSIS. FOCAL CYSTIC CHANGE MAY BE APPRECIATED IN SOME TUMORS. THE FINDINGS RAISE THE POSSIBILITY OF A SYNDROMIC PROCESS ASSOCIATED WITH HEREDITARY PARAGANGLIOMA- PHEOCHROMOCYTOMA AND \"PEDIATRIC TYPE\" GASTROINTESTINAL STROMAL TUMOR (GIST). CLINICAL CORRELATION FOR POTENTIAL GENETIC TESTING IS RECOMMENDED. AM J SURG PATHOL. 2013 OCT;37(10):1469-89.",
+    "category": "KIDNEY",
+    "subcategory": ""
+  },
+  {
+    "code": "NOSDHRCC",
+    "description": "SDHB IMMUNOSTAIN SHOWS LOSS OF EXPRESSION CONSISTENT WITH SDH-DEFICIENT RCC. A MUTATION IN ANY ONE OF THE SDH GENES LEADS TO DESTABILIZATION OF THE SDH PROTEIN COMPLEX AND LACK OF EXPRESSION BY SDHB BY IMMUNOHISTOCHEMISTRY. SDH-DEFICIENT RCC ARE USUALLY ASSOCIATED WITH GERMLINE MUTATION OF SDH, AND GENETIC COUNSELING SHOULD BE CONSIDERED. MOD PATHOL. 2015 JAN;28(1):80-94. AM J SURG PATHOL. 2015 JUN;39(6):858-63. HUM PATHOL. 2015 DEC;46(12):1951-5.",
+    "category": "KIDNEY",
+    "subcategory": ""
+  },
+  {
+    "code": "ONCO",
+    "description": "ONCOCYTIC NEOPLASM. SEE NOTE. NOTE: IF THIS BIOPSY IS REPRESENTATIVE OF THE ENTIRE LESION, IT WOULD BE CONSISTENT WITH AN ONCOCYTOMA. HOWEVER, RENAL CELL CARCINOMA MAY UNCOMMONLY SHOW FOCAL AREAS WITH ONCOCYTIC FEATURES.",
+    "category": "KIDNEY",
+    "subcategory": ""
+  },
+  {
+    "code": "ONCOIHC",
+    "description": "NOTE: IN GENERAL, IMMUNOHISTOCHEMISTRY IS NOT HELPFUL IN THE DIFFERENTIAL DIAGNOSIS OF ONCOCYTOMA AND CHROMOPHOBE RENAL CELL CARCINOMA. THE ONLY STAIN THAT MAY BE USEFUL IS CK7, WHICH SHOWS FOCAL STAINING IN ONCOCYTOMA AND MORE DIFFUSE STAINING IN CHROMOPHOBE RENAL CELL CARCINOMA. (AJSP 2014;38(8):e35-49).",
+    "category": "KIDNEY",
+    "subcategory": ""
+  },
+  {
+    "code": "ONCOCYTO",
+    "description": "NOTE: THERE ARE INNUMERABLE, VARIABLY-SIZED ONCOCYTIC NODULES THROUGHOUT THE KIDNEY. THERE IS A SPECTRUM OF MORPHOLOGY FROM ONCOCYTOMA TO CHROMOPHOBE RENAL CELL CARCINOMA AND HYBRID TUMORS WITH FEATURES OF BOTH. ONCOCYTOSIS MAY BE SEEN SPORADICALLY OR IN THE SETTING OF BIRT-HOGG-DUBE SYNDROME. TUMORS IN THESE PATIENTS, INCLUDING THOSE WITH MORPHOLOGY OF CHROMOPHOBE CARCINOMA, TEND TO BEHAVE INDOLENTLY. EVEN IN THE SETTING OF CONTRALATERAL MASSES, NEPHRON-SPARING MANAGEMENT IS ENCOURAGED.",
+    "category": "KIDNEY",
+    "subcategory": ""
+  },
+  {
+    "code": "ONCONUC",
+    "description": "NOTE: THERE IS TOO MUCH NUCLEAR IRREGULARITY IN NUCLEI WITHOUT DEGENERATIVE ATYPIA FOR THE DIAGNOSIS OF ONCOCYTOMA.",
+    "category": "KIDNEY",
+    "subcategory": ""
+  },
+  {
+    "code": "ONCOFAT",
+    "description": "NOTE: TUMOR INVOLVES PERI-RENAL ADIPOSE TISSUE, WHICH CAN BE SEEN IN ONCOCYTOMAS AND DOES NOT AFFECT ITS BENIGN PROGNOSIS. \\ONCOARCH: The lesion shows a diffuse architectural pattern that is not typical of oncocytoma. \\LOWGRADEONCO: Low grade oncocytic neoplasm, see note. Note: Although the features in this case are not classic for oncocytoma, this neoplasm is low grade and not diagnostic of carcinoma. While we favor it will have a benign clinical course, follow-up is warranted.",
+    "category": "KIDNEY",
+    "subcategory": ""
+  },
+  {
+    "code": "CHROMO",
+    "description": "NOTE: CHROMOPHOBE RENAL CELL CARCINOMA IS A WELL-DEFINED VARIANT THAT HAS A SIGNIFICANTLY BETTER PROGNOSIS THAN CONVENTIONAL (CLEAR CELL) CARCINOMA. WHILE CHROMOPHOBE RENAL CARCINOMAS ARE FREQUENTLY LARGE (MEAN DIAMETER WAS 9 CM IN ONE STUDY), TWO THIRDS OF THEM ARE CONFINED TO THE KIDNEY AT THE TIME OF DIAGNOSIS. WHILE MANY OF THESE TUMORS QUALIFY AS FUHRMAN NUCLEAR GRADE 3, THE FUHRMAN NUCLEAR GRADING SYSTEM DOES NOT ACCURATELY REFLECT THEIR PROGNOSIS. IN GENERAL, PATIENTS WITH STAGE PT1 AND PT2 CHROMOPHOBE TUMORS ARE ALMOST ALWAYS CURED BY SURGERY, WHILE PRESENTATION WITH PT3 OR PT4 DISEASE IS RARE. CONSEQUENTLY IT IS NOT RECOMMENDED TO ASSIGN A FUHRMAN NUCLEAR GRADE TO CHROMOPHOBE RENAL CELL CARCINOMAS (DELAHUNT B, ET AL. FUHRMAN GRADING IS NOT APPROPRIATE FOR CHROMOPHOBE RENAL CELL CARCINOMA. AM J SURG PATHOL. 2007 JUN;31(6):957-60.)",
+    "category": "KIDNEY",
+    "subcategory": ""
+  },
+  {
+    "code": "CNMEST",
+    "description": "CYSTIC NEPHROMA (CN) / MIXED EPITHELIAL STROMAL TUMOR (MEST). SEE NOTE. NOTE: CN AND MEST ARE CONSIDERED BY MOST EXPERTS INCLUDING MYSELF AS THE SAME ENTITY WITH A SPECTRUM OF SOLID AND CYSTIC COMPONENTS, BOTH OCCURRING PREDOMINANTLY IN WOMEN AND COMMONLY SHOWING OVARIAN TYPE STROMA. SOME EXPERTS HAVE COMBINED BOTH LESIONS UNDER THE TERM \"RENAL EPITHELIAL STROMAL TUMOR (REST)\".",
+    "category": "KIDNEY",
+    "subcategory": ""
+  },
+  {
+    "code": "RCCFIBROMYO",
+    "description": "Renal cell carcinoma (RCC) with fibromyomatous stroma. See note. NOTE: The differential diagnosis includes clear cell RCC, TCEB1-mutated RCC, or RCC with TSC mutations. TSC-mutated RCC may be sporadic or associated with tuberous sclerosis. Clinical correlation is recommended.",
+    "category": "KIDNEY",
+    "subcategory": ""
+  },
+  {
+    "code": "ESC",
+    "description": "Eosinophilic solid and cystic renal cell carcinoma. See Note. Note - Stains were performed at Johns Hopkins. Tumor cells show positive staining for CK20 and GPNMB, while Cathepsin K is patchy. This is a recently described renal cell carcinoma subtype which frequently harbors TSC/MTOR pathway mutations, which if present could potentially be amenable to targeted therapy / MTOR inhibition if this tumor were to recur or metastasize. These tumors may be sporadic or may occur in the setting of tuberous sclerosis. At JHH, FISH did not show evidence of a TFEB gene rearrangement (see cytogenetics reports ***JN-CCG***). Reference: Eosinophilic Solid and Cystic (ESC) Renal Cell Carcinomas Harbor TSC Mutations: Molecular Analysis Supports an Expanding Clinicopathologic Spectrum. Am J Surg Pathol. 2018 Sep;42(9):1166-1181. PMID: 29975249.",
+    "category": "KIDNEY",
+    "subcategory": ""
+  },
+  {
+    "code": "ITGCN",
+    "description": "GERM CELL NEOPLASIA IN SITU.",
+    "category": "TESTICLE",
+    "subcategory": ""
+  },
+  {
+    "code": "CORDVAS",
+    "description": "NOTE: TUMOR CELLS ARE PRESENT IN THE VESSELS OF THE SPERMATIC CORD BUT DO NOT INVOLVE THE SOFT TISSUE. THE MAJORITY OF THE PATHOLOGISTS WOULD CONSIDER THIS FINDING PT2 WITH LYMPHOVASCULAR INVASION. HOWEVER, SOME PATHOLOGIST WOULD CONSIDER THIS TO REPRESENT PT3.",
+    "category": "TESTICLE",
+    "subcategory": ""
+  },
+  {
+    "code": "SPERMTUM",
+    "description": "NOTE: IN THE PAST THESE LESIONS WERE REFERRED TO AS SPERMATOCYTIC SEMINOMA. HOWEVER, AS THEY HAVE VIRTUALLY NO COMMON FINDINGS WITH CLASSIC SEMINOMA THE CURRENT RECOMMENDATION IS TO CLASSIFY THEM AS \"SPERMATOCYTIC TUMOR\". THESE LESIONS HAVE NO METASTATIC POTENTIAL.",
+    "category": "TESTICLE",
+    "subcategory": ""
+  },
+  {
+    "code": "TESTFAT",
+    "description": "NOTE: THE CURRENT TNM SYSTEM DOES NOT ACCOUNT FOR STAGING OF TUMORS INVOLVING HILAR ADIPOSE TISSUE. IN THE UPCOMING 2016 WHO CLASSIFICATION, THESE HAVE BEEN ACCEPTED AS PATHOLOGIC STAGE T2.",
+    "category": "TESTICLE",
+    "subcategory": ""
+  },
+  {
+    "code": "ARTLVI",
+    "description": "NOTE: THERE ARE ARTIFACTUALLY DISPLACED LOOSE SEMINOMA CELLS WITHIN VESSELS. IN ORDER TO DIAGNOSE TRUE LYMPHOVASCULAR INVASION IN SEMINOMA, ONE NEEDS EITHER COMPACT TUMOR CELLS ATTACHED TO THE EDGE OF THE VESSEL, OR ASSOCIATED FIBRIN OR GRANULATION TISSUE WITH THE TUMOR IN THE VESSEL.",
+    "category": "TESTICLE",
+    "subcategory": ""
+  },
+  {
+    "code": "TESTISBX1",
+    "description": "***% of seminiferous tubules show moderate hypospermatogenesis. ***% of tubules show Sertoli-only pattern. ***% show sclerotic seminiferous tubules. ***Negative for Germ cell neoplasia in situ.",
+    "category": "TESTICLE",
+    "subcategory": ""
+  },
+  {
+    "code": "PHEO1",
+    "description": "Pheochromocytoma, *** cm. Lymphovascular invasion: ***sent. Mitotic count: *** per 2mm^2. Tumor necrosis: ***sent.",
+    "category": "ADRENAL",
+    "subcategory": ""
+  },
+  {
+    "code": "WEISS",
+    "description": "Modified Weiss score of this lesion is ***/7 as follows (mitosis 6 or more per 10 mm^2 (***/2), Non-clear cytoplasm in >75% of cells (***/2), Atypical mitosis (***), Tumor necrosis (***), Capsular invasion (***).",
+    "category": "ADRENAL",
+    "subcategory": ""
+  },
+  {
+    "code": "PASSGAPP",
+    "description": "Pheochromocytoma of the Adrenal Gland Scoring Scale (PASS) <w:tblPr><w:tblW w:w=\"0\" w:type=\"auto\"/><w:tblInd w:w=\"-5\" w:type=\"dxa\"/><w:tblLayout w:type=\"fixed\"/><w:tblCellMar><w:left w:w=\"0\" w:type=\"dxa\"/><w:right w:w=\"0\" w:type=\"dxa\"/></w:tblCellMar><w:tblLook w:val=\"0000\" w:firstRow=\"0\" w:lastRow=\"0\" w:firstColumn=\"0\" w:lastColumn=\"0\" w:noHBand=\"0\" w:noVBand=\"0\"/></w:tblPr><w:tblGrid><w:gridCol w:w=\"4324\"/><w:gridCol w:w=\"1848\"/></w:tblGrid><w:tr w:rsidR=\"00866DEF\" w14:paraId=\"148FCD25\" w14:textId=\"77777777\"><w:tc><w:tcPr><w:tcW w:w=\"4324\" w:type=\"dxa\"/><w:tcBorders><w:top w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/></w:tcBorders></w:tcPr><w:p w14:paraId=\"2A27806F\" w14:textId=\"77777777\" w:rsidR=\"00866DEF\" w:rsidRDefault=\"00866DEF\"><w:pPr><w:autoSpaceDE w:val=\"0\"/><w:autoSpaceDN w:val=\"0\"/><w:adjustRightInd w:val=\"0\"/><w:jc w:val=\"center\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr></w:pPr><w:r><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr><w:t>Features <w:tcPr><w:tcW w:w=\"1848\" w:type=\"dxa\"/><w:tcBorders><w:top w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/></w:tcBorders></w:tcPr><w:p w14:paraId=\"4876E72F\" w14:textId=\"77777777\" w:rsidR=\"00866DEF\" w:rsidRDefault=\"00866DEF\"><w:pPr><w:autoSpaceDE w:val=\"0\"/><w:autoSpaceDN w:val=\"0\"/><w:adjustRightInd w:val=\"0\"/><w:jc w:val=\"center\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr></w:pPr><w:r><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr><w:t>Score <w:tc><w:tcPr><w:tcW w:w=\"4324\" w:type=\"dxa\"/><w:tcBorders><w:top w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/></w:tcBorders></w:tcPr><w:p w14:paraId=\"6BBDBA76\" w14:textId=\"77777777\" w:rsidR=\"00866DEF\" w:rsidRDefault=\"00866DEF\"><w:pPr><w:autoSpaceDE w:val=\"0\"/><w:autoSpaceDN w:val=\"0\"/><w:adjustRightInd w:val=\"0\"/><w:jc w:val=\"center\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr></w:pPr><w:r><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr><w:t>Large nests or diffuse growth (>10% of tumor volume) <w:tcPr><w:tcW w:w=\"1848\" w:type=\"dxa\"/><w:tcBorders><w:top w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/></w:tcBorders></w:tcPr><w:p w14:paraId=\"734183AA\" w14:textId=\"77777777\" w:rsidR=\"00866DEF\" w:rsidRDefault=\"00866DEF\"><w:pPr><w:autoSpaceDE w:val=\"0\"/><w:autoSpaceDN w:val=\"0\"/><w:adjustRightInd w:val=\"0\"/><w:jc w:val=\"center\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr></w:pPr><w:r><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr><w:t>{0vs2:58291} <w:tc><w:tcPr><w:tcW w:w=\"4324\" w:type=\"dxa\"/><w:tcBorders><w:top w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/></w:tcBorders></w:tcPr><w:p w14:paraId=\"47739D40\" w14:textId=\"77777777\" w:rsidR=\"00866DEF\" w:rsidRDefault=\"00866DEF\"><w:pPr><w:autoSpaceDE w:val=\"0\"/><w:autoSpaceDN w:val=\"0\"/><w:adjustRightInd w:val=\"0\"/><w:jc w:val=\"center\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr></w:pPr><w:r><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr><w:t>Central (middle or large nests) or Confluent tumor necrosis <w:tcPr><w:tcW w:w=\"1848\" w:type=\"dxa\"/><w:tcBorders><w:top w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/></w:tcBorders></w:tcPr><w:p w14:paraId=\"5D2E473A\" w14:textId=\"77777777\" w:rsidR=\"00866DEF\" w:rsidRDefault=\"00866DEF\"><w:pPr><w:autoSpaceDE w:val=\"0\"/><w:autoSpaceDN w:val=\"0\"/><w:adjustRightInd w:val=\"0\"/><w:jc w:val=\"center\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr></w:pPr><w:r><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr><w:t>{0vs2:58291} <w:tc><w:tcPr><w:tcW w:w=\"4324\" w:type=\"dxa\"/><w:tcBorders><w:top w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/></w:tcBorders></w:tcPr><w:p w14:paraId=\"72D4EB14\" w14:textId=\"77777777\" w:rsidR=\"00866DEF\" w:rsidRDefault=\"00866DEF\"><w:pPr><w:autoSpaceDE w:val=\"0\"/><w:autoSpaceDN w:val=\"0\"/><w:adjustRightInd w:val=\"0\"/><w:jc w:val=\"center\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr></w:pPr><w:r><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr><w:t>High cellularity <w:tcPr><w:tcW w:w=\"1848\" w:type=\"dxa\"/><w:tcBorders><w:top w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/></w:tcBorders></w:tcPr><w:p w14:paraId=\"6D4B5865\" w14:textId=\"77777777\" w:rsidR=\"00866DEF\" w:rsidRDefault=\"00866DEF\"><w:pPr><w:autoSpaceDE w:val=\"0\"/><w:autoSpaceDN w:val=\"0\"/><w:adjustRightInd w:val=\"0\"/><w:jc w:val=\"center\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr></w:pPr><w:r><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr><w:t>{0vs2:58291} <w:tc><w:tcPr><w:tcW w:w=\"4324\" w:type=\"dxa\"/><w:tcBorders><w:top w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/></w:tcBorders></w:tcPr><w:p w14:paraId=\"3A068FC4\" w14:textId=\"77777777\" w:rsidR=\"00866DEF\" w:rsidRDefault=\"00866DEF\"><w:pPr><w:autoSpaceDE w:val=\"0\"/><w:autoSpaceDN w:val=\"0\"/><w:adjustRightInd w:val=\"0\"/><w:jc w:val=\"center\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr></w:pPr><w:r><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr><w:t>Cellular monotony <w:tcPr><w:tcW w:w=\"1848\" w:type=\"dxa\"/><w:tcBorders><w:top w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/></w:tcBorders></w:tcPr><w:p w14:paraId=\"28C62740\" w14:textId=\"77777777\" w:rsidR=\"00866DEF\" w:rsidRDefault=\"00866DEF\"><w:pPr><w:autoSpaceDE w:val=\"0\"/><w:autoSpaceDN w:val=\"0\"/><w:adjustRightInd w:val=\"0\"/><w:jc w:val=\"center\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr></w:pPr><w:r><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr><w:t>{0vs2:58291} <w:tc><w:tcPr><w:tcW w:w=\"4324\" w:type=\"dxa\"/><w:tcBorders><w:top w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/></w:tcBorders></w:tcPr><w:p w14:paraId=\"298BC783\" w14:textId=\"77777777\" w:rsidR=\"00866DEF\" w:rsidRDefault=\"00866DEF\"><w:pPr><w:autoSpaceDE w:val=\"0\"/><w:autoSpaceDN w:val=\"0\"/><w:adjustRightInd w:val=\"0\"/><w:jc w:val=\"center\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr></w:pPr><w:r><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr><w:t>Tumor cell spindling <w:tcPr><w:tcW w:w=\"1848\" w:type=\"dxa\"/><w:tcBorders><w:top w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/></w:tcBorders></w:tcPr><w:p w14:paraId=\"7271A2D6\" w14:textId=\"77777777\" w:rsidR=\"00866DEF\" w:rsidRDefault=\"00866DEF\"><w:pPr><w:autoSpaceDE w:val=\"0\"/><w:autoSpaceDN w:val=\"0\"/><w:adjustRightInd w:val=\"0\"/><w:jc w:val=\"center\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr></w:pPr><w:r><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr><w:t>{0vs2:58291} <w:tc><w:tcPr><w:tcW w:w=\"4324\" w:type=\"dxa\"/><w:tcBorders><w:top w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/></w:tcBorders></w:tcPr><w:p w14:paraId=\"46141540\" w14:textId=\"77777777\" w:rsidR=\"00866DEF\" w:rsidRDefault=\"00866DEF\"><w:pPr><w:autoSpaceDE w:val=\"0\"/><w:autoSpaceDN w:val=\"0\"/><w:adjustRightInd w:val=\"0\"/><w:jc w:val=\"center\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr></w:pPr><w:r><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr><w:t xml:space=\"preserve\">Mitotic figures > 3/10 HPF <w:tcPr><w:tcW w:w=\"1848\" w:type=\"dxa\"/><w:tcBorders><w:top w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/></w:tcBorders></w:tcPr><w:p w14:paraId=\"4CA45E1F\" w14:textId=\"77777777\" w:rsidR=\"00866DEF\" w:rsidRDefault=\"00866DEF\"><w:pPr><w:autoSpaceDE w:val=\"0\"/><w:autoSpaceDN w:val=\"0\"/><w:adjustRightInd w:val=\"0\"/><w:jc w:val=\"center\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr></w:pPr><w:r><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr><w:t>{0vs2:58291} <w:tc><w:tcPr><w:tcW w:w=\"4324\" w:type=\"dxa\"/><w:tcBorders><w:top w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/></w:tcBorders></w:tcPr><w:p w14:paraId=\"306F16FE\" w14:textId=\"77777777\" w:rsidR=\"00866DEF\" w:rsidRDefault=\"00866DEF\"><w:pPr><w:autoSpaceDE w:val=\"0\"/><w:autoSpaceDN w:val=\"0\"/><w:adjustRightInd w:val=\"0\"/><w:jc w:val=\"center\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr></w:pPr><w:r><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr><w:t>Atypical mitotic figure(s) <w:tcPr><w:tcW w:w=\"1848\" w:type=\"dxa\"/><w:tcBorders><w:top w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/></w:tcBorders></w:tcPr><w:p w14:paraId=\"30D1CEDD\" w14:textId=\"77777777\" w:rsidR=\"00866DEF\" w:rsidRDefault=\"00866DEF\"><w:pPr><w:autoSpaceDE w:val=\"0\"/><w:autoSpaceDN w:val=\"0\"/><w:adjustRightInd w:val=\"0\"/><w:jc w:val=\"center\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr></w:pPr><w:r><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr><w:t>{0vs2:58291} <w:tc><w:tcPr><w:tcW w:w=\"4324\" w:type=\"dxa\"/><w:tcBorders><w:top w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/></w:tcBorders></w:tcPr><w:p w14:paraId=\"36F2CF7E\" w14:textId=\"77777777\" w:rsidR=\"00866DEF\" w:rsidRDefault=\"00866DEF\"><w:pPr><w:autoSpaceDE w:val=\"0\"/><w:autoSpaceDN w:val=\"0\"/><w:adjustRightInd w:val=\"0\"/><w:jc w:val=\"center\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr></w:pPr><w:r><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr><w:t>Extension into adipose tissue <w:tcPr><w:tcW w:w=\"1848\" w:type=\"dxa\"/><w:tcBorders><w:top w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/></w:tcBorders></w:tcPr><w:p w14:paraId=\"1C0ED7D6\" w14:textId=\"77777777\" w:rsidR=\"00866DEF\" w:rsidRDefault=\"00866DEF\"><w:pPr><w:autoSpaceDE w:val=\"0\"/><w:autoSpaceDN w:val=\"0\"/><w:adjustRightInd w:val=\"0\"/><w:jc w:val=\"center\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr></w:pPr><w:r><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr><w:t>{0vs1:58292} <w:tc><w:tcPr><w:tcW w:w=\"4324\" w:type=\"dxa\"/><w:tcBorders><w:top w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/></w:tcBorders></w:tcPr><w:p w14:paraId=\"083D1063\" w14:textId=\"77777777\" w:rsidR=\"00866DEF\" w:rsidRDefault=\"00866DEF\"><w:pPr><w:autoSpaceDE w:val=\"0\"/><w:autoSpaceDN w:val=\"0\"/><w:adjustRightInd w:val=\"0\"/><w:jc w:val=\"center\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr></w:pPr><w:r><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr><w:t>Vascular invasion <w:tcPr><w:tcW w:w=\"1848\" w:type=\"dxa\"/><w:tcBorders><w:top w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/></w:tcBorders></w:tcPr><w:p w14:paraId=\"29AA4F07\" w14:textId=\"77777777\" w:rsidR=\"00866DEF\" w:rsidRDefault=\"00866DEF\"><w:pPr><w:autoSpaceDE w:val=\"0\"/><w:autoSpaceDN w:val=\"0\"/><w:adjustRightInd w:val=\"0\"/><w:jc w:val=\"center\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr></w:pPr><w:r><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr><w:t>{0vs1:58292} <w:tc><w:tcPr><w:tcW w:w=\"4324\" w:type=\"dxa\"/><w:tcBorders><w:top w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/></w:tcBorders></w:tcPr><w:p w14:paraId=\"6269F0F1\" w14:textId=\"77777777\" w:rsidR=\"00866DEF\" w:rsidRDefault=\"00866DEF\"><w:pPr><w:autoSpaceDE w:val=\"0\"/><w:autoSpaceDN w:val=\"0\"/><w:adjustRightInd w:val=\"0\"/><w:jc w:val=\"center\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr></w:pPr><w:r><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr><w:t>Capsular invasion <w:tcPr><w:tcW w:w=\"1848\" w:type=\"dxa\"/><w:tcBorders><w:top w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/></w:tcBorders></w:tcPr><w:p w14:paraId=\"154D34D8\" w14:textId=\"77777777\" w:rsidR=\"00866DEF\" w:rsidRDefault=\"00866DEF\"><w:pPr><w:autoSpaceDE w:val=\"0\"/><w:autoSpaceDN w:val=\"0\"/><w:adjustRightInd w:val=\"0\"/><w:jc w:val=\"center\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr></w:pPr><w:r><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr><w:t>{0vs1:58292} <w:tc><w:tcPr><w:tcW w:w=\"4324\" w:type=\"dxa\"/><w:tcBorders><w:top w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/></w:tcBorders></w:tcPr><w:p w14:paraId=\"2F79FDB3\" w14:textId=\"77777777\" w:rsidR=\"00866DEF\" w:rsidRDefault=\"00866DEF\"><w:pPr><w:autoSpaceDE w:val=\"0\"/><w:autoSpaceDN w:val=\"0\"/><w:adjustRightInd w:val=\"0\"/><w:jc w:val=\"center\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr></w:pPr><w:r><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr><w:t>Profound nuclear pleomorphism <w:tcPr><w:tcW w:w=\"1848\" w:type=\"dxa\"/><w:tcBorders><w:top w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/></w:tcBorders></w:tcPr><w:p w14:paraId=\"760691E4\" w14:textId=\"77777777\" w:rsidR=\"00866DEF\" w:rsidRDefault=\"00866DEF\"><w:pPr><w:autoSpaceDE w:val=\"0\"/><w:autoSpaceDN w:val=\"0\"/><w:adjustRightInd w:val=\"0\"/><w:jc w:val=\"center\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr></w:pPr><w:r><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr><w:t>{0vs1:58292} <w:tc><w:tcPr><w:tcW w:w=\"4324\" w:type=\"dxa\"/><w:tcBorders><w:top w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/></w:tcBorders></w:tcPr><w:p w14:paraId=\"2FB3320D\" w14:textId=\"77777777\" w:rsidR=\"00866DEF\" w:rsidRDefault=\"00866DEF\"><w:pPr><w:autoSpaceDE w:val=\"0\"/><w:autoSpaceDN w:val=\"0\"/><w:adjustRightInd w:val=\"0\"/><w:jc w:val=\"center\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr></w:pPr><w:r><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr><w:t>Nuclear Hyperchromasia <w:tcPr><w:tcW w:w=\"1848\" w:type=\"dxa\"/><w:tcBorders><w:top w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/></w:tcBorders></w:tcPr><w:p w14:paraId=\"0893DE24\" w14:textId=\"77777777\" w:rsidR=\"00866DEF\" w:rsidRDefault=\"00866DEF\"><w:pPr><w:autoSpaceDE w:val=\"0\"/><w:autoSpaceDN w:val=\"0\"/><w:adjustRightInd w:val=\"0\"/><w:jc w:val=\"center\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr></w:pPr><w:r><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr><w:t>{0vs1:58292} <w:tblPr><w:tblW w:w=\"0\" w:type=\"auto\"/><w:tblInd w:w=\"-5\" w:type=\"dxa\"/><w:tblLayout w:type=\"fixed\"/><w:tblCellMar><w:left w:w=\"0\" w:type=\"dxa\"/><w:right w:w=\"0\" w:type=\"dxa\"/></w:tblCellMar><w:tblLook w:val=\"0000\" w:firstRow=\"0\" w:lastRow=\"0\" w:firstColumn=\"0\" w:lastColumn=\"0\" w:noHBand=\"0\" w:noVBand=\"0\"/></w:tblPr><w:tblGrid><w:gridCol w:w=\"4324\"/><w:gridCol w:w=\"1848\"/></w:tblGrid><w:tr w:rsidR=\"00866DEF\" w14:paraId=\"6B0FC4D1\" w14:textId=\"77777777\"><w:tc><w:tcPr><w:tcW w:w=\"4324\" w:type=\"dxa\"/><w:tcBorders><w:top w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/></w:tcBorders></w:tcPr><w:p w14:paraId=\"5F336A4F\" w14:textId=\"77777777\" w:rsidR=\"00866DEF\" w:rsidRDefault=\"00866DEF\"><w:pPr><w:autoSpaceDE w:val=\"0\"/><w:autoSpaceDN w:val=\"0\"/><w:adjustRightInd w:val=\"0\"/><w:jc w:val=\"center\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:b/><w:bCs/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr></w:pPr><w:r><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:b/><w:bCs/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr><w:t>Total PASS Score <w:tcPr><w:tcW w:w=\"1848\" w:type=\"dxa\"/><w:tcBorders><w:top w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/></w:tcBorders></w:tcPr><w:p w14:paraId=\"528247F8\" w14:textId=\"77777777\" w:rsidR=\"00866DEF\" w:rsidRDefault=\"00866DEF\"><w:pPr><w:autoSpaceDE w:val=\"0\"/><w:autoSpaceDN w:val=\"0\"/><w:adjustRightInd w:val=\"0\"/><w:jc w:val=\"center\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr></w:pPr><w:r><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr><w:t>*** Grading System for Adrenal Pheochromocytoma and Paraganglioma (GAPP) <w:tblPr><w:tblW w:w=\"0\" w:type=\"auto\"/><w:tblInd w:w=\"-5\" w:type=\"dxa\"/><w:tblLayout w:type=\"fixed\"/><w:tblCellMar><w:left w:w=\"0\" w:type=\"dxa\"/><w:right w:w=\"0\" w:type=\"dxa\"/></w:tblCellMar><w:tblLook w:val=\"0000\" w:firstRow=\"0\" w:lastRow=\"0\" w:firstColumn=\"0\" w:lastColumn=\"0\" w:noHBand=\"0\" w:noVBand=\"0\"/></w:tblPr><w:tblGrid><w:gridCol w:w=\"4324\"/><w:gridCol w:w=\"1848\"/></w:tblGrid><w:tr w:rsidR=\"00866DEF\" w14:paraId=\"7B529AB3\" w14:textId=\"77777777\"><w:tc><w:tcPr><w:tcW w:w=\"4324\" w:type=\"dxa\"/><w:tcBorders><w:top w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/></w:tcBorders></w:tcPr><w:p w14:paraId=\"41CCD3D7\" w14:textId=\"77777777\" w:rsidR=\"00866DEF\" w:rsidRDefault=\"00866DEF\"><w:pPr><w:autoSpaceDE w:val=\"0\"/><w:autoSpaceDN w:val=\"0\"/><w:adjustRightInd w:val=\"0\"/><w:jc w:val=\"center\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr></w:pPr><w:r><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr><w:t>Features <w:tcPr><w:tcW w:w=\"1848\" w:type=\"dxa\"/><w:tcBorders><w:top w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/></w:tcBorders></w:tcPr><w:p w14:paraId=\"69E7C3E2\" w14:textId=\"77777777\" w:rsidR=\"00866DEF\" w:rsidRDefault=\"00866DEF\"><w:pPr><w:autoSpaceDE w:val=\"0\"/><w:autoSpaceDN w:val=\"0\"/><w:adjustRightInd w:val=\"0\"/><w:jc w:val=\"center\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr></w:pPr><w:r><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr><w:t>Score <w:tc><w:tcPr><w:tcW w:w=\"4324\" w:type=\"dxa\"/><w:tcBorders><w:top w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/></w:tcBorders></w:tcPr><w:p w14:paraId=\"2B05D0EC\" w14:textId=\"77777777\" w:rsidR=\"00866DEF\" w:rsidRDefault=\"00866DEF\"><w:pPr><w:autoSpaceDE w:val=\"0\"/><w:autoSpaceDN w:val=\"0\"/><w:adjustRightInd w:val=\"0\"/><w:jc w:val=\"center\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr></w:pPr><w:r><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr><w:t>Histologic pattern: Zellballen: 0 Large and Irregular cell nest: 1 Pseudorossette: 1 *** <w:tc><w:tcPr><w:tcW w:w=\"4324\" w:type=\"dxa\"/><w:tcBorders><w:top w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/></w:tcBorders></w:tcPr><w:p w14:paraId=\"238AB5CF\" w14:textId=\"77777777\" w:rsidR=\"00866DEF\" w:rsidRDefault=\"00866DEF\"><w:pPr><w:autoSpaceDE w:val=\"0\"/><w:autoSpaceDN w:val=\"0\"/><w:adjustRightInd w:val=\"0\"/><w:jc w:val=\"center\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr></w:pPr><w:r><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr><w:t>Cellularity: Low (<150): 0 Moderate (150-250): 1 High (>250): 2 *** <w:tc><w:tcPr><w:tcW w:w=\"4324\" w:type=\"dxa\"/><w:tcBorders><w:top w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/></w:tcBorders></w:tcPr><w:p w14:paraId=\"77196A69\" w14:textId=\"77777777\" w:rsidR=\"00866DEF\" w:rsidRDefault=\"00866DEF\"><w:pPr><w:autoSpaceDE w:val=\"0\"/><w:autoSpaceDN w:val=\"0\"/><w:adjustRightInd w:val=\"0\"/><w:jc w:val=\"center\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr></w:pPr><w:r><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr><w:t>Comedo necrosis: Absent: 0 Present: 2 *** <w:tc><w:tcPr><w:tcW w:w=\"4324\" w:type=\"dxa\"/><w:tcBorders><w:top w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/></w:tcBorders></w:tcPr><w:p w14:paraId=\"1F076A8A\" w14:textId=\"77777777\" w:rsidR=\"00866DEF\" w:rsidRDefault=\"00866DEF\"><w:pPr><w:autoSpaceDE w:val=\"0\"/><w:autoSpaceDN w:val=\"0\"/><w:adjustRightInd w:val=\"0\"/><w:jc w:val=\"center\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr></w:pPr><w:r><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr><w:t>Vascular or capsular invasion: Absent: 0 Present: 1 *** <w:tc><w:tcPr><w:tcW w:w=\"4324\" w:type=\"dxa\"/><w:tcBorders><w:top w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/></w:tcBorders></w:tcPr><w:p w14:paraId=\"38BC3D2A\" w14:textId=\"77777777\" w:rsidR=\"00866DEF\" w:rsidRDefault=\"00866DEF\"><w:pPr><w:autoSpaceDE w:val=\"0\"/><w:autoSpaceDN w:val=\"0\"/><w:adjustRightInd w:val=\"0\"/><w:jc w:val=\"center\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr></w:pPr><w:r><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr><w:t>Ki-67 labeling index: < 1%: 0 1-3%: 1 >3%: 2 *** <w:tc><w:tcPr><w:tcW w:w=\"4324\" w:type=\"dxa\"/><w:tcBorders><w:top w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/></w:tcBorders></w:tcPr><w:p w14:paraId=\"6CB612C7\" w14:textId=\"77777777\" w:rsidR=\"00866DEF\" w:rsidRDefault=\"00866DEF\"><w:pPr><w:autoSpaceDE w:val=\"0\"/><w:autoSpaceDN w:val=\"0\"/><w:adjustRightInd w:val=\"0\"/><w:jc w:val=\"center\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr></w:pPr><w:r><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr><w:t>Catecholamine type: Non-functioning: 0 Epinephrine: 0 Norepinephrine+/- Dopamine: 1 *** <w:tblPr><w:tblW w:w=\"0\" w:type=\"auto\"/><w:tblInd w:w=\"-5\" w:type=\"dxa\"/><w:tblLayout w:type=\"fixed\"/><w:tblCellMar><w:left w:w=\"0\" w:type=\"dxa\"/><w:right w:w=\"0\" w:type=\"dxa\"/></w:tblCellMar><w:tblLook w:val=\"0000\" w:firstRow=\"0\" w:lastRow=\"0\" w:firstColumn=\"0\" w:lastColumn=\"0\" w:noHBand=\"0\" w:noVBand=\"0\"/></w:tblPr><w:tblGrid><w:gridCol w:w=\"4324\"/><w:gridCol w:w=\"1848\"/></w:tblGrid><w:tr w:rsidR=\"00866DEF\" w14:paraId=\"6ED5D6BB\" w14:textId=\"77777777\"><w:tc><w:tcPr><w:tcW w:w=\"4324\" w:type=\"dxa\"/><w:tcBorders><w:top w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/></w:tcBorders></w:tcPr><w:p w14:paraId=\"6E52D6A2\" w14:textId=\"77777777\" w:rsidR=\"00866DEF\" w:rsidRDefault=\"00866DEF\"><w:pPr><w:autoSpaceDE w:val=\"0\"/><w:autoSpaceDN w:val=\"0\"/><w:adjustRightInd w:val=\"0\"/><w:jc w:val=\"center\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:b/><w:bCs/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr></w:pPr><w:r><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:b/><w:bCs/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr><w:t>Total GAPP Score <w:tcPr><w:tcW w:w=\"1848\" w:type=\"dxa\"/><w:tcBorders><w:top w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"0\" w:color=\"auto\"/></w:tcBorders></w:tcPr><w:p w14:paraId=\"7B00F577\" w14:textId=\"77777777\" w:rsidR=\"00866DEF\" w:rsidRDefault=\"00866DEF\"><w:pPr><w:autoSpaceDE w:val=\"0\"/><w:autoSpaceDN w:val=\"0\"/><w:adjustRightInd w:val=\"0\"/><w:jc w:val=\"center\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr></w:pPr><w:r><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:sz w:val=\"20\"/><w:szCs w:val=\"20\"/></w:rPr><w:t>*** References: [1] Koh JM, et al. Validation of pathological grading systems for predicting metastatic potential in pheochromocytoma and paraganglioma. PLoS One. 2017; 12(11): e0187398. [2] Thompson LD. Pheochromocytoma of the Adrenal gland Scaled Score (PASS) to separate benign from malignant neoplasms: a clinicopathologic and immunophenotypic study of 100 cases. Am J Surg Pathol. 2002; 26:551-66. [3] Kimura N, et al. Phaeochromocytoma Study Group in Japan. Pathological grading for predicting metastasis in phaeochromocytoma and paraganglioma. Endocr Relat Cancer. 2014; 6;21:405.",
+    "category": "ADRENAL",
+    "subcategory": ""
+  },
+  {
+    "code": "NOCAFRY",
+    "description": "NOTE: IN PART DUE TO MARKED CAUTERY ARTIFACT, A DEFINITIVE DIAGNOSIS CANNOT BE MADE.",
+    "category": "GENERAL",
+    "subcategory": ""
+  },
+  {
+    "code": "NOCACRU",
+    "description": "IN PART DUE TO MECHANICAL DISTORTION, A DEFINITIVE DIAGNOSIS CANNOT BE MADE.",
+    "category": "GENERAL",
+    "subcategory": ""
+  },
+  {
+    "code": "TID",
+    "description": "TISSUE INSUFFICIENT FOR DIAGNOSIS",
+    "category": "GENERAL",
+    "subcategory": ""
+  },
+  {
+    "code": "AI",
+    "description": "ACUTE INFLAMMATION",
+    "category": "GENERAL",
+    "subcategory": ""
+  },
+  {
+    "code": "CI",
+    "description": "CHRONIC INFLAMMATION",
+    "category": "GENERAL",
+    "subcategory": ""
+  },
+  {
+    "code": "ACI",
+    "description": "ACUTE AND CHRONIC INFLAMMATION",
+    "category": "GENERAL",
+    "subcategory": ""
+  },
+  {
+    "code": "W",
+    "description": "WITH",
+    "category": "GENERAL",
+    "subcategory": ""
+  },
+  {
+    "code": "WO",
+    "description": "WITHOUT",
+    "category": "GENERAL",
+    "subcategory": ""
+  },
+  {
+    "code": "CW",
+    "description": "CONSISTENT WITH",
+    "category": "GENERAL",
+    "subcategory": ""
+  },
+  {
+    "code": "OC",
+    "description": "ORGAN CONFINED",
+    "category": "GENERAL",
+    "subcategory": ""
+  },
+  {
+    "code": "REC",
+    "description": "REACTIVE EPITHELIAL CHANGES",
+    "category": "GENERAL",
+    "subcategory": ""
+  },
+  {
+    "code": "NFT",
+    "description": "NEGATIVE FOR TUMOR",
+    "category": "GENERAL",
+    "subcategory": ""
+  },
+  {
+    "code": "MRNFT",
+    "description": "MARGINS OF RESECTION NEGATIVE FOR TUMOR",
+    "category": "GENERAL",
+    "subcategory": ""
+  },
+  {
+    "code": "LVI",
+    "description": "LYMPHOVASCULAR INVASION IDENTIFIED. 1 \\LN, 2 \\LNS, 3 \\LNS, ETC. = [ONE, TWO, THREE, ETC.] LYMPH NODE(S) AND ASSOCIATED FIBROADIPOSE TISSUE IS/ARE NEGATIVE FOR TUMOR.",
+    "category": "GENERAL",
+    "subcategory": ""
+  },
+  {
+    "code": "CCR",
+    "description": "CLINICAL CORRELATION IS RECOMMENDED",
+    "category": "GENERAL",
+    "subcategory": ""
+  },
+  {
+    "code": "PSA",
+    "description": "PROSTATE-SPECIFIC ANTIGEN",
+    "category": "GENERAL",
+    "subcategory": ""
+  },
+  {
+    "code": "PSAP",
+    "description": "PROSTATE-SPECIFIC ACID PHOSPHATASE",
+    "category": "GENERAL",
+    "subcategory": ""
+  },
+  {
+    "code": "HMWCK",
+    "description": "HIGH MOLECULAR WEIGHT CYTOKERATIN",
+    "category": "GENERAL",
+    "subcategory": ""
+  },
+  {
+    "code": "IPOUT",
+    "description": "STAINS WERE PERFORMED AT THE OUTSIDE INSTITUTION.",
+    "category": "GENERAL",
+    "subcategory": ""
+  },
+  {
+    "code": "IPJHH",
+    "description": "STAINS WERE PERFORMED AT JOHNS HOPKINS.",
+    "category": "GENERAL",
+    "subcategory": ""
+  },
+  {
+    "code": "SIM",
+    "description": "SUBMITTED IMMUNOHISTOCHEMICAL STAINS DEMONSTRATE THE FOLLOWING RESULTS:",
+    "category": "GENERAL",
+    "subcategory": ""
+  },
+  {
+    "code": "IMJH",
+    "description": "IMMUNOHISTOCHEMICAL STAINS PERFORMED IN THE JOHNS HOPKINS IMMUNOPATHOLOGY LABORATORY DEMONSTRATE THE FOLLOWING RESULTS:",
+    "category": "GENERAL",
+    "subcategory": ""
+  },
+  {
+    "code": "DESTAIN",
+    "description": "NOTE: AN ATTEMPT WAS MADE TO DESTAIN THE H&E SLIDE AND DESTAIN IT WITH ANTIBODIES FOR HIGH MOLECULAR WEIGHT CYTOKERATIN. THESE STAINS, HOWEVER, WERE UNSUCCESSFUL AND NON-CONTRIBUTORY. NOT A REAL MACRO",
+    "category": "GENERAL",
+    "subcategory": ""
+  },
+  {
+    "code": "RENAL",
+    "description": "THE BACKGROUND KIDNEY SHOWS MILD/MODERATE/EXTENSIVE INTERSTITIAL FIBROSIS, MILD/MODERATE/EXTENSIVE GLOBAL GLOMERULOSCLEROSIS, AND MILD/MODERATE/SEVERE VASCULAR SCLEROSIS.",
+    "category": "GENERAL",
+    "subcategory": ""
+  }
+]
